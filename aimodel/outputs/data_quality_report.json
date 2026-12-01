@@ -1,0 +1,660 @@
+{
+  "generated_at": "2026-12-01T01:15:54",
+  "root": "/Users/pabitra/Desktop/aimodel",
+  "files": {
+    "delhi-daily-aqi.csv": {
+      "path": "delhi-daily-aqi.csv",
+      "format": "csv",
+      "bytes": 165192,
+      "md5": "39965025663173988151af625ba910d8",
+      "kind": "city_daily_aqi",
+      "frequency": "daily",
+      "rows": 4203,
+      "columns": [
+        "date",
+        "aqi",
+        "category",
+        "main_pollutant",
+        "stations_reporting"
+      ],
+      "dtypes": {
+        "date": "datetime64[us]",
+        "aqi": "float64",
+        "category": "str",
+        "main_pollutant": "str",
+        "stations_reporting": "str"
+      },
+      "date_range": {
+        "first": "2015-05-01 00:00:00",
+        "last": "2026-11-29 00:00:00"
+      },
+      "date_format": "%Y-%m-%d",
+      "missing": {
+        "date": 0,
+        "aqi": 1,
+        "category": 0,
+        "main_pollutant": 0,
+        "stations_reporting": 97
+      },
+      "duplicate_dates": 0,
+      "aqi": {
+        "count": 4202,
+        "min": 41.0,
+        "p50": 199.0,
+        "p99": 440.0,
+        "max": 497.0,
+        "negatives": 0
+      },
+      "out_of_range_0_500": 0,
+      "gaps": {
+        "expected_days": 4231,
+        "missing_days": 28,
+        "missing_sample": [
+          "2015-05-14",
+          "2015-06-05",
+          "2015-06-06",
+          "2015-06-09",
+          "2015-06-10",
+          "2015-06-11",
+          "2015-06-12",
+          "2015-06-29",
+          "2015-06-30",
+          "2015-08-28"
+        ]
+      },
+      "units": "Indian AQI (unitless)",
+      "notes": [
+        "Leading '#' source comment line and UTF-8 BOM",
+        "Unnamed trailing column = stations reporting (e.g. 59/59)"
+      ]
+    },
+    "delhi-PM2.5-daily.csv": {
+      "path": "delhi-PM2.5-daily.csv",
+      "format": "csv",
+      "bytes": 83794,
+      "md5": "8b663f56b19d71f4bd06eaa7b3ef20ef",
+      "kind": "city_daily_pm25",
+      "frequency": "daily",
+      "rows": 4352,
+      "columns": [
+        "date",
+        "pm25",
+        "hours_measured"
+      ],
+      "dtypes": {
+        "date": "datetime64[us]",
+        "pm25": "float64",
+        "hours_measured": "int64"
+      },
+      "date_range": {
+        "first": "2015-01-01 00:00:00",
+        "last": "2026-11-30 00:00:00"
+      },
+      "missing": {
+        "date": 0,
+        "pm25": 4,
+        "hours_measured": 0
+      },
+      "duplicate_dates": 0,
+      "pm25": {
+        "count": 4348,
+        "min": 9.4,
+        "p50": 82.2,
+        "p99": 355.2359999999997,
+        "max": 744.3,
+        "negatives": 0
+      },
+      "hours_measured": {
+        "count": 4352,
+        "min": 11.0,
+        "p50": 24.0,
+        "p99": 24.0,
+        "max": 24.0,
+        "negatives": 0
+      },
+      "days_below_16h": 4,
+      "gaps": {
+        "expected_days": 4352,
+        "missing_days": 0,
+        "missing_sample": []
+      },
+      "units": "\u00b5g/m\u00b3",
+      "notes": [
+        "Source comment: a day's value is shown when at least 16 hours were measured"
+      ]
+    },
+    "del-dtu-cpcb-2024-25.csv": {
+      "path": "del-dtu-cpcb-2024-25.csv",
+      "format": "csv",
+      "bytes": 11622160,
+      "md5": "39775ffc35ca803d0532ea773d4d0069",
+      "kind": "station_15min",
+      "station_id": "dtu",
+      "cpcb_site": [
+        "2025",
+        "site_118"
+      ],
+      "station_names": [
+        "DTU, Delhi - CPCB"
+      ],
+      "frequency_minutes": 15.0,
+      "rows": 70177,
+      "timestamp_format": "ISO8601 with +0000 (UTC) -> converted to Asia/Kolkata",
+      "date_range": {
+        "first": "2024-01-01 05:30:00+05:30",
+        "last": "2026-01-01 05:15:00+05:30"
+      },
+      "duplicate_timestamps": 0,
+      "missing_fraction": {
+        "pm25": 0.072,
+        "pm10": 0.083,
+        "no2": 0.038,
+        "so2": 0.022,
+        "co": 0.017,
+        "o3": 0.025,
+        "at_c": 1.0,
+        "rh": 0.052,
+        "ws_ms": 0.419,
+        "wd_deg": 0.067,
+        "bp_mmhg": 0.982
+      },
+      "pollutants": {
+        "pm25": {
+          "count": 65115,
+          "min": 0.05,
+          "p50": 53.0,
+          "p99": 397.0,
+          "max": 1000.0,
+          "negatives": 0
+        },
+        "pm10": {
+          "count": 64346,
+          "min": 0.38,
+          "p50": 185.0,
+          "p99": 799.0,
+          "max": 1000.0,
+          "negatives": 0
+        },
+        "no2": {
+          "count": 67495,
+          "min": 0.01,
+          "p50": 37.66,
+          "p99": 85.93,
+          "max": 469.75,
+          "negatives": 0
+        },
+        "so2": {
+          "count": 68600,
+          "min": 0.01,
+          "p50": 35.86,
+          "p99": 69.33,
+          "max": 145.03,
+          "negatives": 0
+        },
+        "co": {
+          "count": 68990,
+          "min": 0.0,
+          "p50": 0.7,
+          "p99": 3.27,
+          "max": 9.45,
+          "negatives": 0
+        },
+        "o3": {
+          "count": 68407,
+          "min": 0.02,
+          "p50": 28.35,
+          "p99": 135.51700000000014,
+          "max": 426.69,
+          "negatives": 0
+        }
+      },
+      "coordinates_in_file": false,
+      "units": {
+        "pm25": "\u00b5g/m\u00b3",
+        "pm10": "\u00b5g/m\u00b3",
+        "no2": "\u00b5g/m\u00b3",
+        "so2": "\u00b5g/m\u00b3",
+        "co": "mg/m\u00b3",
+        "o3": "\u00b5g/m\u00b3"
+      }
+    },
+    "del-ihbas-cpcb-2024-25.csv": {
+      "path": "del-ihbas-cpcb-2024-25.csv",
+      "format": "csv",
+      "bytes": 13678677,
+      "md5": "3284dbcd07bc6f577e873b939fd7cea4",
+      "kind": "station_15min",
+      "station_id": "ihbas",
+      "cpcb_site": [
+        "2025",
+        "site_114"
+      ],
+      "station_names": [
+        "IHBAS, Dilshad Garden, Delhi - CPCB"
+      ],
+      "frequency_minutes": 15.0,
+      "rows": 70177,
+      "timestamp_format": "ISO8601 with +0000 (UTC) -> converted to Asia/Kolkata",
+      "date_range": {
+        "first": "2024-01-01 05:30:00+05:30",
+        "last": "2026-01-01 05:15:00+05:30"
+      },
+      "duplicate_timestamps": 0,
+      "missing_fraction": {
+        "pm25": 0.111,
+        "pm10": 0.108,
+        "no2": 0.1,
+        "so2": 0.116,
+        "co": 0.136,
+        "o3": 0.086,
+        "at_c": 1.0,
+        "rh": 0.073,
+        "ws_ms": 0.074,
+        "wd_deg": 0.078,
+        "bp_mmhg": 1.0
+      },
+      "pollutants": {
+        "pm25": {
+          "count": 62384,
+          "min": 5.0,
+          "p50": 62.9,
+          "p99": 314.9359999999986,
+          "max": 889.9,
+          "negatives": 0
+        },
+        "pm10": {
+          "count": 62586,
+          "min": 6.2,
+          "p50": 143.9,
+          "p99": 499.4,
+          "max": 940.6,
+          "negatives": 0
+        },
+        "no2": {
+          "count": 63147,
+          "min": 0.01,
+          "p50": 36.45,
+          "p99": 108.12780000000006,
+          "max": 469.51,
+          "negatives": 0
+        },
+        "so2": {
+          "count": 62049,
+          "min": 0.2,
+          "p50": 11.79,
+          "p99": 55.49519999999997,
+          "max": 198.81,
+          "negatives": 0
+        },
+        "co": {
+          "count": 60666,
+          "min": 0.0,
+          "p50": 1.11,
+          "p99": 4.183499999999985,
+          "max": 9.95,
+          "negatives": 0
+        },
+        "o3": {
+          "count": 64130,
+          "min": 0.36,
+          "p50": 17.66,
+          "p99": 62.41419999999999,
+          "max": 282.73,
+          "negatives": 0
+        }
+      },
+      "coordinates_in_file": false,
+      "units": {
+        "pm25": "\u00b5g/m\u00b3",
+        "pm10": "\u00b5g/m\u00b3",
+        "no2": "\u00b5g/m\u00b3",
+        "so2": "\u00b5g/m\u00b3",
+        "co": "mg/m\u00b3",
+        "o3": "\u00b5g/m\u00b3"
+      }
+    },
+    "del-ito-cpcb-2024-25.csv": {
+      "path": "del-ito-cpcb-2024-25.csv",
+      "format": "csv",
+      "bytes": 9463652,
+      "md5": "cedc90b6da327e6135f0bc5c1f173655",
+      "kind": "station_15min",
+      "station_id": "ito",
+      "cpcb_site": [
+        "2025",
+        "site_117"
+      ],
+      "station_names": [
+        "ITO, Delhi - CPCB"
+      ],
+      "frequency_minutes": 15.0,
+      "rows": 68985,
+      "timestamp_format": "ISO8601 with +0000 (UTC) -> converted to Asia/Kolkata",
+      "date_range": {
+        "first": "2024-01-01 05:30:00+05:30",
+        "last": "2026-01-01 05:00:00+05:30"
+      },
+      "duplicate_timestamps": 0,
+      "missing_fraction": {
+        "pm25": 0.059,
+        "pm10": 0.056,
+        "no2": 0.027,
+        "so2": 0.045,
+        "co": 0.011,
+        "o3": 0.024,
+        "at_c": 1.0,
+        "rh": 1.0,
+        "ws_ms": 1.0,
+        "wd_deg": 1.0,
+        "bp_mmhg": 1.0
+      },
+      "pollutants": {
+        "pm25": {
+          "count": 64899,
+          "min": 5.0,
+          "p50": 71.0,
+          "p99": 431.0,
+          "max": 985.0,
+          "negatives": 0
+        },
+        "pm10": {
+          "count": 65088,
+          "min": 1.0,
+          "p50": 126.0,
+          "p99": 560.0,
+          "max": 983.0,
+          "negatives": 0
+        },
+        "no2": {
+          "count": 67124,
+          "min": 0.1,
+          "p50": 59.4,
+          "p99": 342.43100000000123,
+          "max": 499.2,
+          "negatives": 0
+        },
+        "so2": {
+          "count": 65887,
+          "min": 0.1,
+          "p50": 12.9,
+          "p99": 31.7,
+          "max": 195.8,
+          "negatives": 0
+        },
+        "co": {
+          "count": 68192,
+          "min": 0.0,
+          "p50": 1.14,
+          "p99": 5.86,
+          "max": 9.98,
+          "negatives": 0
+        },
+        "o3": {
+          "count": 67329,
+          "min": 0.1,
+          "p50": 16.2,
+          "p99": 104.4,
+          "max": 354.3,
+          "negatives": 0
+        }
+      },
+      "coordinates_in_file": false,
+      "units": {
+        "pm25": "\u00b5g/m\u00b3",
+        "pm10": "\u00b5g/m\u00b3",
+        "no2": "\u00b5g/m\u00b3",
+        "so2": "\u00b5g/m\u00b3",
+        "co": "mg/m\u00b3",
+        "o3": "\u00b5g/m\u00b3"
+      }
+    },
+    "del-sirifort-cpcb-2024-25.csv": {
+      "path": "del-sirifort-cpcb-2024-25.csv",
+      "format": "csv",
+      "bytes": 12426347,
+      "md5": "821bea806680e19311f79e27cd3ea412",
+      "kind": "station_15min",
+      "station_id": "sirifort",
+      "cpcb_site": [
+        "2025",
+        "site_119"
+      ],
+      "station_names": [
+        "Sirifort, Delhi - CPCB"
+      ],
+      "frequency_minutes": 15.0,
+      "rows": 70177,
+      "timestamp_format": "ISO8601 with +0000 (UTC) -> converted to Asia/Kolkata",
+      "date_range": {
+        "first": "2024-01-01 05:30:00+05:30",
+        "last": "2026-01-01 05:15:00+05:30"
+      },
+      "duplicate_timestamps": 0,
+      "missing_fraction": {
+        "pm25": 0.173,
+        "pm10": 0.035,
+        "no2": 0.048,
+        "so2": 0.027,
+        "co": 0.017,
+        "o3": 0.023,
+        "at_c": 0.13,
+        "rh": 0.016,
+        "ws_ms": 0.346,
+        "wd_deg": 0.096,
+        "bp_mmhg": 1.0
+      },
+      "pollutants": {
+        "pm25": {
+          "count": 58056,
+          "min": 0.04,
+          "p50": 68.95,
+          "p99": 418.0,
+          "max": 938.4,
+          "negatives": 0
+        },
+        "pm10": {
+          "count": 67730,
+          "min": 0.04,
+          "p50": 176.0,
+          "p99": 634.0,
+          "max": 1000.0,
+          "negatives": 0
+        },
+        "no2": {
+          "count": 66791,
+          "min": 0.01,
+          "p50": 37.39,
+          "p99": 179.40100000000007,
+          "max": 497.45,
+          "negatives": 0
+        },
+        "so2": {
+          "count": 68293,
+          "min": 0.05,
+          "p50": 31.3,
+          "p99": 65.21,
+          "max": 166.49,
+          "negatives": 0
+        },
+        "co": {
+          "count": 68979,
+          "min": 0.0,
+          "p50": 0.78,
+          "p99": 5.15,
+          "max": 9.67,
+          "negatives": 0
+        },
+        "o3": {
+          "count": 68559,
+          "min": 0.01,
+          "p50": 22.25,
+          "p99": 109.98259999999995,
+          "max": 470.39,
+          "negatives": 0
+        }
+      },
+      "coordinates_in_file": false,
+      "units": {
+        "pm25": "\u00b5g/m\u00b3",
+        "pm10": "\u00b5g/m\u00b3",
+        "no2": "\u00b5g/m\u00b3",
+        "so2": "\u00b5g/m\u00b3",
+        "co": "mg/m\u00b3",
+        "o3": "\u00b5g/m\u00b3"
+      }
+    },
+    "dtu2017-2023.csv": {
+      "path": "dtu2017-2023.csv",
+      "format": "csv",
+      "bytes": 316996,
+      "md5": "57a91506a7d3521a8264be41a3359de1",
+      "kind": "station_hourly_matrix",
+      "station_id": "dtu",
+      "layout": "Month-YYYY blocks, day rows x 24 hour columns",
+      "parse_stats": {
+        "month_blocks": 84,
+        "day_rows": 2503,
+        "unlabelled_rows_dropped": 1,
+        "skipped_lines": 84,
+        "bad_cells": 0
+      },
+      "hourly_rows": 60072,
+      "non_null_values": 57125,
+      "date_range": {
+        "first": "2017-01-01 00:00:00+05:30",
+        "last": "2023-12-31 23:00:00+05:30"
+      },
+      "values": {
+        "count": 57125,
+        "min": 1.0,
+        "p50": 182.0,
+        "p99": 500.0,
+        "max": 500.0,
+        "negatives": 0
+      },
+      "cells_equal_500": 1879,
+      "cells_above_500": 0,
+      "daily_mean_corr_with_city_aqi": 0.9266714775188306,
+      "days_compared": 2357,
+      "unit_inference": "No pollutant label in file. Values are capped at 500 -> most likely hourly AQI (unit unverified)."
+    },
+    "ihbas2017-2023.csv": {
+      "path": "ihbas2017-2023.csv",
+      "format": "csv",
+      "bytes": 317649,
+      "md5": "cc9628a82f587f016fa69e559d913ccc",
+      "kind": "station_hourly_matrix",
+      "station_id": "ihbas",
+      "layout": "Month-YYYY blocks, day rows x 24 hour columns",
+      "parse_stats": {
+        "month_blocks": 84,
+        "day_rows": 2494,
+        "unlabelled_rows_dropped": 1,
+        "skipped_lines": 84,
+        "bad_cells": 0
+      },
+      "hourly_rows": 59856,
+      "non_null_values": 55096,
+      "date_range": {
+        "first": "2017-01-01 00:00:00+05:30",
+        "last": "2023-12-31 23:00:00+05:30"
+      },
+      "values": {
+        "count": 55096,
+        "min": 1.0,
+        "p50": 165.0,
+        "p99": 493.0,
+        "max": 500.0,
+        "negatives": 0
+      },
+      "cells_equal_500": 494,
+      "cells_above_500": 0,
+      "daily_mean_corr_with_city_aqi": 0.9042758391404863,
+      "days_compared": 2245,
+      "unit_inference": "No pollutant label in file. Values are capped at 500 -> most likely hourly AQI (unit unverified)."
+    },
+    "sirifort2017-2023.csv": {
+      "path": "sirifort2017-2023.csv",
+      "format": "csv",
+      "bytes": 315151,
+      "md5": "d89c90fd002ab129651e495b2f648b23",
+      "kind": "station_hourly_matrix",
+      "station_id": "sirifort",
+      "layout": "Month-YYYY blocks, day rows x 24 hour columns",
+      "parse_stats": {
+        "month_blocks": 84,
+        "day_rows": 2506,
+        "unlabelled_rows_dropped": 1,
+        "skipped_lines": 84,
+        "bad_cells": 0
+      },
+      "hourly_rows": 60144,
+      "non_null_values": 54612,
+      "date_range": {
+        "first": "2017-01-01 00:00:00+05:30",
+        "last": "2023-12-31 23:00:00+05:30"
+      },
+      "values": {
+        "count": 54612,
+        "min": 2.0,
+        "p50": 190.0,
+        "p99": 500.0,
+        "max": 678.0,
+        "negatives": 0
+      },
+      "cells_equal_500": 1236,
+      "cells_above_500": 1,
+      "daily_mean_corr_with_city_aqi": 0.9266465524222688,
+      "days_compared": 2213,
+      "unit_inference": "No pollutant label in file. Values are capped at 500 -> most likely hourly AQI (unit unverified)."
+    },
+    "ipo2017-2023.csv": {
+      "path": "ipo2017-2023.csv",
+      "format": "csv",
+      "bytes": 317649,
+      "md5": "cc9628a82f587f016fa69e559d913ccc",
+      "kind": "station_hourly_matrix",
+      "station_id": "unknown_station_ipo",
+      "layout": "Month-YYYY blocks, day rows x 24 hour columns",
+      "parse_stats": {
+        "month_blocks": 84,
+        "day_rows": 2494,
+        "unlabelled_rows_dropped": 1,
+        "skipped_lines": 84,
+        "bad_cells": 0
+      },
+      "hourly_rows": 59856,
+      "non_null_values": 55096,
+      "date_range": {
+        "first": "2017-01-01 00:00:00+05:30",
+        "last": "2023-12-31 23:00:00+05:30"
+      },
+      "values": {
+        "count": 55096,
+        "min": 1.0,
+        "p50": 165.0,
+        "p99": 493.0,
+        "max": 500.0,
+        "negatives": 0
+      },
+      "cells_equal_500": 494,
+      "cells_above_500": 0,
+      "daily_mean_corr_with_city_aqi": 0.9042758391404863,
+      "days_compared": 2245,
+      "unit_inference": "No pollutant label in file. Values are capped at 500 -> most likely hourly AQI (unit unverified)."
+    }
+  },
+  "findings": [
+    "ipo2017-2023: duplicate_of_ihbas"
+  ],
+  "ipo_decision": {
+    "decision": "duplicate_of_ihbas",
+    "identical_to_ihbas": true,
+    "reason": "ipo2017-2023 has the same MD5 hash as ihbas2017-2023, so it is a copy of IHBAS, not ITO. It has no station-name column, and it cannot be correlated with ITO 2024-25 because the periods do not overlap. Excluded."
+  },
+  "overlaps": {
+    "city_aqi_vs_city_pm25": "both daily, 2015 -> 2026-11; joined on date",
+    "legacy_2017_23_vs_2024_25": "no temporal overlap; units differ (legacy likely hourly AQI vs \u00b5g/m\u00b3) -> not merged"
+  },
+  "root_processed_dir_present": false
+}

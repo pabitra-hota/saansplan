@@ -1,0 +1,891 @@
+{
+  "generated_at": "2026-12-01T01:58:37",
+  "mode": "walk_forward_benchmark",
+  "method": "Expanding-window walk-forward: retrain before each winter (Oct 1) on all earlier data; forecast every day Oct 1 - end Feb with a 1-day lead (issue 18:00 IST). Choices made only on selection winters 2019-20..2022-23; winters 2023-24..2025-26 locked.",
+  "config": "v2_rf50_widecal",
+  "probability_method": "residual_cdf",
+  "probability_thresholds": {
+    "301": 0.44,
+    "401": 0.18,
+    "451": 0.03
+  },
+  "selection_winter_alert_results": {
+    "301": {
+      "p": 0.44,
+      "events": 285,
+      "hits": 243,
+      "misses": 42,
+      "false_alarms": 35,
+      "alarms": 278,
+      "recall": 0.853
+    },
+    "401": {
+      "p": 0.18,
+      "events": 65,
+      "hits": 49,
+      "misses": 16,
+      "false_alarms": 39,
+      "alarms": 88,
+      "recall": 0.754
+    },
+    "451": {
+      "p": 0.03,
+      "events": 11,
+      "hits": 9,
+      "misses": 2,
+      "false_alarms": 37,
+      "alarms": 46,
+      "recall": 0.818
+    }
+  },
+  "selection_winter_regression": {
+    "n": 605,
+    "mae": 31.65,
+    "rmse": 41.72,
+    "bias": -2.01,
+    "coverage_90": 0.823,
+    "mae_persistence": 42.01,
+    "point_ge_301": {
+      "events": 285,
+      "hits": 235,
+      "misses": 50,
+      "false_alarms": 28,
+      "alarms": 263
+    },
+    "point_ge_401": {
+      "events": 65,
+      "hits": 28,
+      "misses": 37,
+      "false_alarms": 8,
+      "alarms": 36
+    },
+    "point_ge_451": {
+      "events": 11,
+      "hits": 1,
+      "misses": 10,
+      "false_alarms": 1,
+      "alarms": 2
+    }
+  },
+  "recall_targets": {
+    "301": 0.85,
+    "401": 0.75,
+    "451": 0.75
+  },
+  "aqews_published": {
+    "source": "CEEW (Oct 2025), 'How well can Delhi predict air quality' - evaluation of Delhi's Air Quality Early Warning System",
+    "source_url": "https://www.ceew.in/sites/default/files/ceew-how-well-can-delhi-predict-air-quality.pdf",
+    "winters": {
+      "2023-24": {
+        "aqi_gt_300": {
+          "hits": 83,
+          "events": 92
+        },
+        "aqi_gt_400": {
+          "hits": 1,
+          "events": 15
+        }
+      },
+      "2024-25": {
+        "aqi_gt_300": {
+          "hits": 54,
+          "events": 58
+        },
+        "aqi_gt_400": {
+          "hits": 5,
+          "events": 14
+        }
+      }
+    },
+    "pm25_bias": "underpredicts PM2.5 by ~30-35% (as reported in press coverage of the brief)",
+    "false_alarms": "not published"
+  },
+  "winters": {
+    "2023-24": {
+      "observed_weather": {
+        "saansplan_v2": {
+          "n": 152,
+          "mae": 29.53,
+          "rmse": 40.5,
+          "bias": 9.06,
+          "bias_pct": 3.0,
+          "mae_persistence": 32.51,
+          "coverage_90": 0.842,
+          "skill_vs_persistence": 0.092,
+          "point_ge_301": {
+            "events": 92,
+            "hits": 88,
+            "misses": 4,
+            "false_alarms": 6,
+            "alarms": 94
+          },
+          "persistence_ge_301": {
+            "events": 92,
+            "hits": 84,
+            "misses": 8,
+            "false_alarms": 8,
+            "alarms": 92
+          },
+          "prob_ge_301": {
+            "events": 92,
+            "hits": 88,
+            "misses": 4,
+            "false_alarms": 6,
+            "alarms": 94
+          },
+          "point_ge_401": {
+            "events": 15,
+            "hits": 6,
+            "misses": 9,
+            "false_alarms": 3,
+            "alarms": 9
+          },
+          "persistence_ge_401": {
+            "events": 15,
+            "hits": 7,
+            "misses": 8,
+            "false_alarms": 8,
+            "alarms": 15
+          },
+          "prob_ge_401": {
+            "events": 15,
+            "hits": 12,
+            "misses": 3,
+            "false_alarms": 20,
+            "alarms": 32
+          },
+          "point_ge_451": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 2
+          },
+          "prob_ge_451": {
+            "events": 2,
+            "hits": 1,
+            "misses": 1,
+            "false_alarms": 20,
+            "alarms": 21
+          }
+        },
+        "saansplan_v1": {
+          "n": 152,
+          "mae": 36.99,
+          "rmse": 50.49,
+          "bias": 20.81,
+          "bias_pct": 6.9,
+          "mae_persistence": 32.51,
+          "coverage_90": 0.901,
+          "skill_vs_persistence": -0.138,
+          "point_ge_301": {
+            "events": 92,
+            "hits": 89,
+            "misses": 3,
+            "false_alarms": 12,
+            "alarms": 101
+          },
+          "persistence_ge_301": {
+            "events": 92,
+            "hits": 84,
+            "misses": 8,
+            "false_alarms": 8,
+            "alarms": 92
+          },
+          "point_ge_401": {
+            "events": 15,
+            "hits": 9,
+            "misses": 6,
+            "false_alarms": 9,
+            "alarms": 18
+          },
+          "persistence_ge_401": {
+            "events": 15,
+            "hits": 7,
+            "misses": 8,
+            "false_alarms": 8,
+            "alarms": 15
+          },
+          "point_ge_451": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 2
+          }
+        }
+      },
+      "archived_forecast": {
+        "saansplan_v2": {
+          "n": 41,
+          "mae": 46.72,
+          "rmse": 57.73,
+          "bias": 28.51,
+          "bias_pct": 10.9,
+          "mae_persistence": 37.73,
+          "coverage_90": 0.659,
+          "skill_vs_persistence": -0.238,
+          "point_ge_301": {
+            "events": 16,
+            "hits": 14,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 16
+          },
+          "persistence_ge_301": {
+            "events": 16,
+            "hits": 15,
+            "misses": 1,
+            "false_alarms": 2,
+            "alarms": 17
+          },
+          "prob_ge_301": {
+            "events": 16,
+            "hits": 15,
+            "misses": 1,
+            "false_alarms": 3,
+            "alarms": 18
+          },
+          "point_ge_401": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_401": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 2
+          },
+          "prob_ge_401": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "point_ge_451": {
+            "events": 0,
+            "hits": 0,
+            "misses": 0,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 0,
+            "hits": 0,
+            "misses": 0,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "prob_ge_451": {
+            "events": 0,
+            "hits": 0,
+            "misses": 0,
+            "false_alarms": 0,
+            "alarms": 0
+          }
+        },
+        "saansplan_v1": {
+          "n": 41,
+          "mae": 65.33,
+          "rmse": 79.52,
+          "bias": 59.0,
+          "bias_pct": 22.7,
+          "mae_persistence": 37.73,
+          "coverage_90": 0.659,
+          "skill_vs_persistence": -0.732,
+          "point_ge_301": {
+            "events": 16,
+            "hits": 16,
+            "misses": 0,
+            "false_alarms": 8,
+            "alarms": 24
+          },
+          "persistence_ge_301": {
+            "events": 16,
+            "hits": 15,
+            "misses": 1,
+            "false_alarms": 2,
+            "alarms": 17
+          },
+          "point_ge_401": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 2
+          },
+          "persistence_ge_401": {
+            "events": 2,
+            "hits": 0,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 2
+          },
+          "point_ge_451": {
+            "events": 0,
+            "hits": 0,
+            "misses": 0,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 0,
+            "hits": 0,
+            "misses": 0,
+            "false_alarms": 0,
+            "alarms": 0
+          }
+        }
+      }
+    },
+    "2024-25": {
+      "observed_weather": {
+        "saansplan_v2": {
+          "n": 149,
+          "mae": 31.9,
+          "rmse": 40.97,
+          "bias": -8.79,
+          "bias_pct": -3.1,
+          "mae_persistence": 37.82,
+          "coverage_90": 0.819,
+          "skill_vs_persistence": 0.157,
+          "point_ge_301": {
+            "events": 67,
+            "hits": 58,
+            "misses": 9,
+            "false_alarms": 3,
+            "alarms": 61
+          },
+          "persistence_ge_301": {
+            "events": 67,
+            "hits": 58,
+            "misses": 9,
+            "false_alarms": 10,
+            "alarms": 68
+          },
+          "prob_ge_301": {
+            "events": 67,
+            "hits": 59,
+            "misses": 8,
+            "false_alarms": 5,
+            "alarms": 64
+          },
+          "point_ge_401": {
+            "events": 14,
+            "hits": 4,
+            "misses": 10,
+            "false_alarms": 1,
+            "alarms": 5
+          },
+          "persistence_ge_401": {
+            "events": 14,
+            "hits": 9,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 14
+          },
+          "prob_ge_401": {
+            "events": 14,
+            "hits": 5,
+            "misses": 9,
+            "false_alarms": 5,
+            "alarms": 10
+          },
+          "point_ge_451": {
+            "events": 3,
+            "hits": 0,
+            "misses": 3,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 3,
+            "hits": 1,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 3
+          },
+          "prob_ge_451": {
+            "events": 3,
+            "hits": 2,
+            "misses": 1,
+            "false_alarms": 4,
+            "alarms": 6
+          }
+        },
+        "saansplan_v1": {
+          "n": 149,
+          "mae": 35.27,
+          "rmse": 45.71,
+          "bias": -11.92,
+          "bias_pct": -4.2,
+          "mae_persistence": 37.82,
+          "coverage_90": 0.933,
+          "skill_vs_persistence": 0.067,
+          "point_ge_301": {
+            "events": 67,
+            "hits": 50,
+            "misses": 17,
+            "false_alarms": 6,
+            "alarms": 56
+          },
+          "persistence_ge_301": {
+            "events": 67,
+            "hits": 58,
+            "misses": 9,
+            "false_alarms": 10,
+            "alarms": 68
+          },
+          "point_ge_401": {
+            "events": 14,
+            "hits": 4,
+            "misses": 10,
+            "false_alarms": 1,
+            "alarms": 5
+          },
+          "persistence_ge_401": {
+            "events": 14,
+            "hits": 9,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 14
+          },
+          "point_ge_451": {
+            "events": 3,
+            "hits": 0,
+            "misses": 3,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 3,
+            "hits": 1,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 3
+          }
+        }
+      },
+      "archived_forecast": {
+        "saansplan_v2": {
+          "n": 149,
+          "mae": 32.35,
+          "rmse": 41.97,
+          "bias": -11.23,
+          "bias_pct": -3.9,
+          "mae_persistence": 37.82,
+          "coverage_90": 0.846,
+          "skill_vs_persistence": 0.145,
+          "point_ge_301": {
+            "events": 67,
+            "hits": 56,
+            "misses": 11,
+            "false_alarms": 3,
+            "alarms": 59
+          },
+          "persistence_ge_301": {
+            "events": 67,
+            "hits": 58,
+            "misses": 9,
+            "false_alarms": 10,
+            "alarms": 68
+          },
+          "prob_ge_301": {
+            "events": 67,
+            "hits": 56,
+            "misses": 11,
+            "false_alarms": 3,
+            "alarms": 59
+          },
+          "point_ge_401": {
+            "events": 14,
+            "hits": 4,
+            "misses": 10,
+            "false_alarms": 0,
+            "alarms": 4
+          },
+          "persistence_ge_401": {
+            "events": 14,
+            "hits": 9,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 14
+          },
+          "prob_ge_401": {
+            "events": 14,
+            "hits": 5,
+            "misses": 9,
+            "false_alarms": 3,
+            "alarms": 8
+          },
+          "point_ge_451": {
+            "events": 3,
+            "hits": 0,
+            "misses": 3,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 3,
+            "hits": 1,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 3
+          },
+          "prob_ge_451": {
+            "events": 3,
+            "hits": 2,
+            "misses": 1,
+            "false_alarms": 5,
+            "alarms": 7
+          }
+        },
+        "saansplan_v1": {
+          "n": 149,
+          "mae": 35.71,
+          "rmse": 46.94,
+          "bias": -14.23,
+          "bias_pct": -5.0,
+          "mae_persistence": 37.82,
+          "coverage_90": 0.926,
+          "skill_vs_persistence": 0.056,
+          "point_ge_301": {
+            "events": 67,
+            "hits": 52,
+            "misses": 15,
+            "false_alarms": 3,
+            "alarms": 55
+          },
+          "persistence_ge_301": {
+            "events": 67,
+            "hits": 58,
+            "misses": 9,
+            "false_alarms": 10,
+            "alarms": 68
+          },
+          "point_ge_401": {
+            "events": 14,
+            "hits": 1,
+            "misses": 13,
+            "false_alarms": 0,
+            "alarms": 1
+          },
+          "persistence_ge_401": {
+            "events": 14,
+            "hits": 9,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 14
+          },
+          "point_ge_451": {
+            "events": 3,
+            "hits": 0,
+            "misses": 3,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 3,
+            "hits": 1,
+            "misses": 2,
+            "false_alarms": 2,
+            "alarms": 3
+          }
+        }
+      }
+    },
+    "2025-26": {
+      "observed_weather": {
+        "saansplan_v2": {
+          "n": 151,
+          "mae": 28.21,
+          "rmse": 36.91,
+          "bias": -14.02,
+          "bias_pct": -4.8,
+          "mae_persistence": 35.05,
+          "coverage_90": 0.881,
+          "skill_vs_persistence": 0.195,
+          "point_ge_301": {
+            "events": 80,
+            "hits": 57,
+            "misses": 23,
+            "false_alarms": 5,
+            "alarms": 62
+          },
+          "persistence_ge_301": {
+            "events": 80,
+            "hits": 64,
+            "misses": 16,
+            "false_alarms": 16,
+            "alarms": 80
+          },
+          "prob_ge_301": {
+            "events": 80,
+            "hits": 57,
+            "misses": 23,
+            "false_alarms": 5,
+            "alarms": 62
+          },
+          "point_ge_401": {
+            "events": 10,
+            "hits": 2,
+            "misses": 8,
+            "false_alarms": 0,
+            "alarms": 2
+          },
+          "persistence_ge_401": {
+            "events": 10,
+            "hits": 5,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 10
+          },
+          "prob_ge_401": {
+            "events": 10,
+            "hits": 7,
+            "misses": 3,
+            "false_alarms": 7,
+            "alarms": 14
+          },
+          "point_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 1,
+            "alarms": 1
+          },
+          "prob_ge_451": {
+            "events": 1,
+            "hits": 1,
+            "misses": 0,
+            "false_alarms": 8,
+            "alarms": 9
+          }
+        },
+        "saansplan_v1": {
+          "n": 151,
+          "mae": 31.89,
+          "rmse": 41.1,
+          "bias": -18.28,
+          "bias_pct": -6.2,
+          "mae_persistence": 35.05,
+          "coverage_90": 0.854,
+          "skill_vs_persistence": 0.09,
+          "point_ge_301": {
+            "events": 80,
+            "hits": 53,
+            "misses": 27,
+            "false_alarms": 3,
+            "alarms": 56
+          },
+          "persistence_ge_301": {
+            "events": 80,
+            "hits": 64,
+            "misses": 16,
+            "false_alarms": 16,
+            "alarms": 80
+          },
+          "point_ge_401": {
+            "events": 10,
+            "hits": 2,
+            "misses": 8,
+            "false_alarms": 0,
+            "alarms": 2
+          },
+          "persistence_ge_401": {
+            "events": 10,
+            "hits": 5,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 10
+          },
+          "point_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 1,
+            "alarms": 1
+          }
+        }
+      },
+      "archived_forecast": {
+        "saansplan_v2": {
+          "n": 151,
+          "mae": 27.82,
+          "rmse": 37.4,
+          "bias": -13.5,
+          "bias_pct": -4.6,
+          "mae_persistence": 35.05,
+          "coverage_90": 0.881,
+          "skill_vs_persistence": 0.206,
+          "point_ge_301": {
+            "events": 80,
+            "hits": 57,
+            "misses": 23,
+            "false_alarms": 5,
+            "alarms": 62
+          },
+          "persistence_ge_301": {
+            "events": 80,
+            "hits": 64,
+            "misses": 16,
+            "false_alarms": 16,
+            "alarms": 80
+          },
+          "prob_ge_301": {
+            "events": 80,
+            "hits": 59,
+            "misses": 21,
+            "false_alarms": 5,
+            "alarms": 64
+          },
+          "point_ge_401": {
+            "events": 10,
+            "hits": 2,
+            "misses": 8,
+            "false_alarms": 0,
+            "alarms": 2
+          },
+          "persistence_ge_401": {
+            "events": 10,
+            "hits": 5,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 10
+          },
+          "prob_ge_401": {
+            "events": 10,
+            "hits": 7,
+            "misses": 3,
+            "false_alarms": 8,
+            "alarms": 15
+          },
+          "point_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 1,
+            "alarms": 1
+          },
+          "prob_ge_451": {
+            "events": 1,
+            "hits": 1,
+            "misses": 0,
+            "false_alarms": 8,
+            "alarms": 9
+          }
+        },
+        "saansplan_v1": {
+          "n": 151,
+          "mae": 30.83,
+          "rmse": 40.03,
+          "bias": -18.02,
+          "bias_pct": -6.1,
+          "mae_persistence": 35.05,
+          "coverage_90": 0.861,
+          "skill_vs_persistence": 0.12,
+          "point_ge_301": {
+            "events": 80,
+            "hits": 54,
+            "misses": 26,
+            "false_alarms": 4,
+            "alarms": 58
+          },
+          "persistence_ge_301": {
+            "events": 80,
+            "hits": 64,
+            "misses": 16,
+            "false_alarms": 16,
+            "alarms": 80
+          },
+          "point_ge_401": {
+            "events": 10,
+            "hits": 2,
+            "misses": 8,
+            "false_alarms": 0,
+            "alarms": 2
+          },
+          "persistence_ge_401": {
+            "events": 10,
+            "hits": 5,
+            "misses": 5,
+            "false_alarms": 5,
+            "alarms": 10
+          },
+          "point_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 0,
+            "alarms": 0
+          },
+          "persistence_ge_451": {
+            "events": 1,
+            "hits": 0,
+            "misses": 1,
+            "false_alarms": 1,
+            "alarms": 1
+          }
+        }
+      }
+    }
+  },
+  "pm25_bias_pct": {
+    "2019-20": -1.8,
+    "2020-21": -1.3,
+    "2021-22": 3.9,
+    "2022-23": 6.2,
+    "2023-24": 5.3,
+    "2024-25": -8.2,
+    "2025-26": -10.3
+  },
+  "pm25_mae": {
+    "2019-20": 36.8,
+    "2020-21": 38.9,
+    "2021-22": 32.9,
+    "2022-23": 29.4,
+    "2023-24": 32.6,
+    "2024-25": 33.6,
+    "2025-26": 31.6
+  }
+}

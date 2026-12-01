@@ -1,0 +1,65 @@
+{
+  "todo": "TODO(human): verify the CPCB AQI health-impact wording (English and Hindi) against the CPCB National AQI document.",
+  "source": "CPCB National Air Quality Index - health impacts per AQI category",
+  "source_url": "https://cpcb.nic.in/national-air-quality-index/",
+  "categories": {
+    "Good":         {"en": "Minimal impact.", "hi": "न्यूनतम प्रभाव।"},
+    "Satisfactory": {"en": "May cause minor breathing discomfort to sensitive people.", "hi": "संवेदनशील लोगों को सांस लेने में हल्की तकलीफ हो सकती है।"},
+    "Moderate":     {"en": "May cause breathing discomfort to people with lung disease such as asthma, and discomfort to people with heart disease, children and older adults.", "hi": "फेफड़ों के रोग (जैसे अस्थमा) वाले लोगों को सांस लेने में तकलीफ, तथा हृदय रोगियों, बच्चों और बुज़ुर्गों को असुविधा हो सकती है।"},
+    "Poor":         {"en": "May cause breathing discomfort to people on prolonged exposure, and discomfort to people with heart disease.", "hi": "लंबे समय तक संपर्क में रहने पर लोगों को सांस लेने में तकलीफ, और हृदय रोगियों को असुविधा हो सकती है।"},
+    "Very Poor":    {"en": "May cause respiratory illness to people on prolonged exposure. Effect may be more pronounced in people with lung and heart diseases.", "hi": "लंबे समय तक संपर्क में रहने पर सांस की बीमारी हो सकती है। फेफड़े और हृदय रोगियों पर असर अधिक हो सकता है।"},
+    "Severe":       {"en": "May cause respiratory effects even on healthy people, and serious health impacts on people with lung or heart disease. Health impacts may be experienced even during light physical activity.", "hi": "स्वस्थ लोगों पर भी श्वसन प्रभाव, और फेफड़े या हृदय रोगियों पर गंभीर प्रभाव हो सकता है। हल्की शारीरिक गतिविधि में भी असर महसूस हो सकता है।"}
+  },
+  "levels": {
+    "low": ["Good", "Satisfactory"],
+    "moderate": ["Moderate"],
+    "high": ["Poor"],
+    "very_high": ["Very Poor", "Severe"]
+  },
+  "personas": {
+    "citizen": {
+      "low": {"en": ["Normal outdoor activity is fine."], "hi": ["सामान्य बाहरी गतिविधि ठीक है।"]},
+      "moderate": {"en": ["Sensitive people should limit long or heavy outdoor exertion."], "hi": ["संवेदनशील लोग लंबी या भारी बाहरी मेहनत सीमित करें।"]},
+      "high": {"en": ["Limit prolonged outdoor exertion.", "Prefer indoor activity.", "Wear a well-fitted N95 mask outdoors."], "hi": ["लंबी बाहरी मेहनत सीमित करें।", "घर के अंदर की गतिविधि को प्राथमिकता दें।", "बाहर अच्छी तरह फिट N95 मास्क पहनें।"]},
+      "very_high": {"en": ["Avoid outdoor exertion.", "Keep windows closed during peak hours.", "Use an air purifier if you have one.", "Wear a well-fitted N95 mask outdoors."], "hi": ["बाहरी मेहनत से बचें।", "व्यस्त समय में खिड़कियाँ बंद रखें।", "यदि उपलब्ध हो तो एयर प्यूरीफ़ायर चलाएँ।", "बाहर अच्छी तरह फिट N95 मास्क पहनें।"]}
+    },
+    "student": {
+      "low": {"en": ["Outdoor play and sports are fine."], "hi": ["बाहर खेलना ठीक है।"]},
+      "moderate": {"en": ["Students with asthma should take it easy during outdoor sports."], "hi": ["अस्थमा वाले छात्र बाहरी खेलों में सावधानी रखें।"]},
+      "high": {"en": ["Prefer indoor assembly and indoor physical activity.", "Wear an N95 mask while commuting."], "hi": ["प्रार्थना सभा और शारीरिक गतिविधि घर के अंदर करें।", "आने-जाने में N95 मास्क पहनें।"]},
+      "very_high": {"en": ["Move assembly and sports indoors.", "Keep classroom windows closed during peak hours.", "Wear an N95 mask while commuting."], "hi": ["प्रार्थना सभा और खेल घर के अंदर करें।", "व्यस्त समय में कक्षा की खिड़कियाँ बंद रखें।", "आने-जाने में N95 मास्क पहनें।"]}
+    },
+    "elderly": {
+      "low": {"en": ["Normal activity is fine."], "hi": ["सामान्य गतिविधि ठीक है।"]},
+      "moderate": {"en": ["Limit long outdoor walks; continue prescribed inhalers or medicines as already advised by your doctor."], "hi": ["लंबी बाहरी सैर सीमित करें; डॉक्टर द्वारा पहले से बताए गए इनहेलर या दवाएँ जारी रखें।"]},
+      "high": {"en": ["Prefer indoor activity.", "Keep windows closed.", "Continue prescribed inhalers or medicines as already advised by your doctor."], "hi": ["घर के अंदर की गतिविधि को प्राथमिकता दें।", "खिड़कियाँ बंद रखें।", "डॉक्टर द्वारा पहले से बताए गए इनहेलर या दवाएँ जारी रखें।"]},
+      "very_high": {"en": ["Stay indoors as much as possible.", "Use an air purifier if you have one.", "Continue prescribed inhalers or medicines as already advised by your doctor."], "hi": ["जितना हो सके घर के अंदर रहें।", "यदि उपलब्ध हो तो एयर प्यूरीफ़ायर चलाएँ।", "डॉक्टर द्वारा पहले से बताए गए इनहेलर या दवाएँ जारी रखें।"]}
+    },
+    "athlete": {
+      "low": {"en": ["Training outdoors is fine."], "hi": ["बाहर प्रशिक्षण ठीक है।"]},
+      "moderate": {"en": ["Shorten high-intensity outdoor sessions."], "hi": ["उच्च तीव्रता वाले बाहरी सत्र छोटे करें।"]},
+      "high": {"en": ["Move high-intensity training indoors.", "Limit prolonged outdoor exertion."], "hi": ["उच्च तीव्रता का प्रशिक्षण घर के अंदर करें।", "लंबी बाहरी मेहनत सीमित करें।"]},
+      "very_high": {"en": ["Avoid outdoor training.", "Train indoors with windows closed."], "hi": ["बाहर प्रशिक्षण से बचें।", "खिड़कियाँ बंद रखकर अंदर प्रशिक्षण करें।"]}
+    },
+    "outdoor_worker": {
+      "low": {"en": ["Normal work is fine."], "hi": ["सामान्य काम ठीक है।"]},
+      "moderate": {"en": ["Take regular breaks."], "hi": ["नियमित विराम लें।"]},
+      "high": {"en": ["Wear a well-fitted N95 mask.", "Take more frequent breaks, indoors where possible."], "hi": ["अच्छी तरह फिट N95 मास्क पहनें।", "जहाँ संभव हो, अंदर जाकर अधिक बार विराम लें।"]},
+      "very_high": {"en": ["Wear a well-fitted N95 mask.", "Reduce heavy exertion and take frequent indoor breaks."], "hi": ["अच्छी तरह फिट N95 मास्क पहनें।", "भारी मेहनत कम करें और बार-बार अंदर विराम लें।"]}
+    },
+    "construction_business": {
+      "low": {"en": ["Follow standard dust-control practice."], "hi": ["सामान्य धूल-नियंत्रण नियमों का पालन करें।"]},
+      "moderate": {"en": ["Keep dust-control measures (covering, sprinkling) active."], "hi": ["धूल-नियंत्रण उपाय (ढकना, छिड़काव) सक्रिय रखें।"]},
+      "high": {"en": ["Strengthen dust mitigation; GRAP measures may apply - check official CAQM orders.", "Provide N95 masks to workers."], "hi": ["धूल-नियंत्रण कड़ा करें; GRAP उपाय लागू हो सकते हैं - आधिकारिक CAQM आदेश देखें।", "मज़दूरों को N95 मास्क दें।"]},
+      "very_high": {"en": ["Plan for possible restrictions on construction activity; check official CAQM orders before scheduling work.", "Provide N95 masks to workers."], "hi": ["निर्माण कार्य पर संभावित प्रतिबंधों के लिए योजना बनाएँ; काम तय करने से पहले आधिकारिक CAQM आदेश देखें।", "मज़दूरों को N95 मास्क दें।"]}
+    },
+    "authority": {
+      "low": {"en": ["Routine monitoring."], "hi": ["सामान्य निगरानी।"]},
+      "moderate": {"en": ["Monitor the forecast trend and the GRAP threshold risk."], "hi": ["पूर्वानुमान की प्रवृत्ति और GRAP सीमा जोखिम की निगरानी करें।"]},
+      "high": {"en": ["Prepare Stage I/II readiness; issue public health advisories."], "hi": ["चरण I/II की तैयारी करें; जन स्वास्थ्य सलाह जारी करें।"]},
+      "very_high": {"en": ["Prepare for higher-stage measures pending official CAQM decisions; issue public health advisories."], "hi": ["आधिकारिक CAQM निर्णय तक उच्च चरण के उपायों की तैयारी करें; जन स्वास्थ्य सलाह जारी करें।"]}
+    }
+  },
+  "see_doctor_if": {"en": "See a doctor or call 112 if you have breathlessness, chest pain or dizziness.",
+                    "hi": "अगर सांस फूलना, सीने में दर्द या चक्कर आए तो डॉक्टर से मिलें या 112 पर कॉल करें।"}
+}

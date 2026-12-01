@@ -1,0 +1,162 @@
+[
+  {
+    "id": "central-delhi",
+    "name": "Central Delhi",
+    "coordinates": [
+      77.218,
+      28.667
+    ]
+  },
+  {
+    "id": "anand-vihar",
+    "name": "Anand Vihar",
+    "coordinates": [
+      77.315,
+      28.647
+    ]
+  },
+  {
+    "id": "connaught-place",
+    "name": "Connaught Place",
+    "coordinates": [
+      77.216,
+      28.631
+    ]
+  },
+  {
+    "id": "ito",
+    "name": "ITO",
+    "coordinates": [
+      77.241,
+      28.628
+    ]
+  },
+  {
+    "id": "punjabi-bagh",
+    "name": "Punjabi Bagh",
+    "coordinates": [
+      77.131,
+      28.669
+    ]
+  },
+  {
+    "id": "rohini",
+    "name": "Rohini",
+    "coordinates": [
+      77.105,
+      28.739
+    ]
+  },
+  {
+    "id": "dwarka",
+    "name": "Dwarka",
+    "coordinates": [
+      77.044,
+      28.592
+    ]
+  },
+  {
+    "id": "rk-puram",
+    "name": "RK Puram",
+    "coordinates": [
+      77.181,
+      28.565
+    ]
+  },
+  {
+    "id": "wazirpur",
+    "name": "Wazirpur",
+    "coordinates": [
+      77.164,
+      28.699
+    ]
+  },
+  {
+    "id": "bawana",
+    "name": "Bawana",
+    "coordinates": [
+      77.036,
+      28.799
+    ]
+  },
+  {
+    "id": "narela",
+    "name": "Narela",
+    "coordinates": [
+      77.092,
+      28.853
+    ]
+  },
+  {
+    "id": "okhla",
+    "name": "Okhla",
+    "coordinates": [
+      77.278,
+      28.535
+    ]
+  },
+  {
+    "id": "jahangirpuri",
+    "name": "Jahangirpuri",
+    "coordinates": [
+      77.163,
+      28.729
+    ]
+  },
+  {
+    "id": "mundka",
+    "name": "Mundka",
+    "coordinates": [
+      77.031,
+      28.682
+    ]
+  },
+  {
+    "id": "najafgarh",
+    "name": "Najafgarh",
+    "coordinates": [
+      76.982,
+      28.61
+    ]
+  },
+  {
+    "id": "noida",
+    "name": "Noida",
+    "coordinates": [
+      77.391,
+      28.535
+    ]
+  },
+  {
+    "id": "greater-noida",
+    "name": "Greater Noida",
+    "coordinates": [
+      77.504,
+      28.474
+    ]
+  },
+  {
+    "id": "gurugram",
+    "name": "Gurugram",
+    "coordinates": [
+      77.027,
+      28.459
+    ]
+  },
+  {
+    "id": "ghaziabad",
+    "name": "Ghaziabad",
+    "coordinates": [
+      77.454,
+      28.669
+    ]
+  },
+  {
+    "id": "faridabad",
+    "name": "Faridabad",
+    "coordinates": [
+      77.317,
+      28.408
+    ]
+  }
+]

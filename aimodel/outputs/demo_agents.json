@@ -1,0 +1,380 @@
+{
+  "issue_date": "2025-12-13",
+  "note": "Rule-based fallback outputs (generated_by=fallback) for offline demos.",
+  "briefing_citizen_en": {
+    "agent": "briefing",
+    "generated_by": "fallback",
+    "style": "citizen",
+    "language": "en",
+    "lines": [
+      "For 2025-12-14: Severe likely (AQI 408, range 352–464; confidence Medium).",
+      "GRAP Stage III risk, Stage IV watch (predicted, not official). Chance of AQI above 400: 60%.",
+      "Why (model drivers): shallow night-time layer; wxp_rain_sum.",
+      "Advice: Avoid outdoor exertion. Keep windows closed during peak hours.",
+      "Replay check: actual AQI was 461 (Severe)."
+    ],
+    "text": "For 2025-12-14: Severe likely (AQI 408, range 352–464; confidence Medium).\nGRAP Stage III risk, Stage IV watch (predicted, not official). Chance of AQI above 400: 60%.\nWhy (model drivers): shallow night-time layer; wxp_rain_sum.\nAdvice: Avoid outdoor exertion. Keep windows closed during peak hours.\nReplay check: actual AQI was 461 (Severe).",
+    "tools_used": [
+      "get_forecast",
+      "get_health_advice"
+    ],
+    "sources": [
+      {
+        "name": "SaansPlan model historical_replay",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      },
+      {
+        "name": "CPCB National AQI",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "Weather",
+        "detail": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)"
+      }
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "briefing_authority_en": {
+    "agent": "briefing",
+    "generated_by": "fallback",
+    "style": "authority",
+    "language": "en",
+    "lines": [
+      "For 2025-12-14: Severe likely (AQI 408, range 352–464; confidence Medium).",
+      "GRAP Stage III risk, Stage IV watch (predicted, not official). Chance of AQI above 400: 60%.",
+      "Why (model drivers): shallow night-time layer; wxp_rain_sum.",
+      "Action: Prepare for higher-stage measures pending official CAQM decisions; issue public health advisories. Official GRAP orders: caqm.nic.in.",
+      "Replay check: actual AQI was 461 (Severe)."
+    ],
+    "text": "For 2025-12-14: Severe likely (AQI 408, range 352–464; confidence Medium).\nGRAP Stage III risk, Stage IV watch (predicted, not official). Chance of AQI above 400: 60%.\nWhy (model drivers): shallow night-time layer; wxp_rain_sum.\nAction: Prepare for higher-stage measures pending official CAQM decisions; issue public health advisories. Official GRAP orders: caqm.nic.in.\nReplay check: actual AQI was 461 (Severe).",
+    "tools_used": [
+      "get_forecast",
+      "get_health_advice"
+    ],
+    "sources": [
+      {
+        "name": "SaansPlan model historical_replay",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      },
+      {
+        "name": "CPCB National AQI",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "Weather",
+        "detail": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)"
+      }
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "briefing_citizen_hi": {
+    "agent": "briefing",
+    "generated_by": "fallback",
+    "style": "citizen",
+    "language": "hi",
+    "lines": [
+      "2025-12-14 के लिए: गंभीर की संभावना (AQI 408, सीमा 352–464, विश्वास: Medium).",
+      "GRAP चरण III का अनुमानित जोखिम, चरण IV पर नज़र (आधिकारिक नहीं)।",
+      "कारण (मॉडल): Shallow night-time layer, wxp_rain_sum।",
+      "सलाह: बाहरी मेहनत से बचें। व्यस्त समय में खिड़कियाँ बंद रखें।",
+      "आधिकारिक GRAP आदेश: caqm.nic.in"
+    ],
+    "text": "2025-12-14 के लिए: गंभीर की संभावना (AQI 408, सीमा 352–464, विश्वास: Medium).\nGRAP चरण III का अनुमानित जोखिम, चरण IV पर नज़र (आधिकारिक नहीं)।\nकारण (मॉडल): Shallow night-time layer, wxp_rain_sum।\nसलाह: बाहरी मेहनत से बचें। व्यस्त समय में खिड़कियाँ बंद रखें।\nआधिकारिक GRAP आदेश: caqm.nic.in",
+    "tools_used": [
+      "get_forecast",
+      "get_health_advice"
+    ],
+    "sources": [
+      {
+        "name": "SaansPlan model historical_replay",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      },
+      {
+        "name": "CPCB National AQI",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "Weather",
+        "detail": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)"
+      }
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "policy_en": {
+    "agent": "policy",
+    "generated_by": "fallback",
+    "mode": "policy_text",
+    "question": "What measures apply at GRAP Stage III?",
+    "language": "en",
+    "stages_referenced": [
+      3
+    ],
+    "source_url": "https://caqm.nic.in/",
+    "policy_verified_by_human": false,
+    "sources": [
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      }
+    ],
+    "answer": "Stage III - Severe (AQI 401–450): Earlier measures continue; authorities may consider restricting non-essential construction and demolition, restricting older (BS-III petrol / BS-IV diesel) light vehicles, closing stone crushers and mining, and shifting primary classes to hybrid mode.\nSource: https://caqm.nic.in/ (policy text not yet human-verified; check the latest CAQM order)",
+    "tools_used": [
+      "get_grap_policy"
+    ],
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "policy_hi": {
+    "agent": "policy",
+    "generated_by": "fallback",
+    "mode": "policy_text",
+    "question": "चरण IV में क्या होता है?",
+    "language": "hi",
+    "stages_referenced": [
+      4
+    ],
+    "source_url": "https://caqm.nic.in/",
+    "policy_verified_by_human": false,
+    "sources": [
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      }
+    ],
+    "answer": "Stage IV - Severe+ (AQI 451–500): सभी पिछले उपाय जारी रहते हैं; अधिकारी दिल्ली में गैर-आवश्यक ट्रकों के प्रवेश पर रोक, सार्वजनिक परियोजनाओं के निर्माण पर रोक, कर्मचारियों के लिए घर से काम, और अधिक कक्षाओं के लिए हाइब्रिड/ऑनलाइन पढ़ाई पर विचार कर सकते हैं।\nस्रोत: https://caqm.nic.in/ (नीति पाठ मानव द्वारा सत्यापित नहीं)",
+    "tools_used": [
+      "get_grap_policy"
+    ],
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "advisor_student_en": {
+    "agent": "advisor",
+    "generated_by": "fallback",
+    "persona": "student",
+    "language": "en",
+    "verdict": "2025-12-14: Severe expected (AQI 408, range 352–464).",
+    "day_plan": [
+      {
+        "time": "07:00",
+        "label": "Morning walk",
+        "advice": "Move assembly and sports indoors. CAMS PM2.5 around this hour ≈ 241 µg/m³ (higher than the day's median; external model)."
+      },
+      {
+        "time": "08:00",
+        "label": "School commute",
+        "advice": "Move assembly and sports indoors. CAMS PM2.5 around this hour ≈ 252 µg/m³ (higher than the day's median; external model)."
+      },
+      {
+        "time": "17:30",
+        "label": "Evening cricket",
+        "advice": "Move assembly and sports indoors. CAMS PM2.5 around this hour ≈ 216 µg/m³ (relatively lower than the day's median; external model). Relatively lower; air still polluted."
+      }
+    ],
+    "health_notes": [
+      "May cause respiratory effects even on healthy people, and serious health impacts on people with lung or heart disease. Health impacts may be experienced even during light physical activity.",
+      "Move assembly and sports indoors.",
+      "Keep classroom windows closed during peak hours.",
+      "Wear an N95 mask while commuting."
+    ],
+    "see_doctor_if": "See a doctor or call 112 if you have breathlessness, chest pain or dizziness.",
+    "hourly_source": "CAMS hourly PM2.5 via Open-Meteo (external model, not SaansPlan)",
+    "sources": [
+      {
+        "name": "SaansPlan forecast",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CPCB AQI health statements",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "CAMS via Open-Meteo",
+        "url": "https://open-meteo.com/en/docs/air-quality-api"
+      }
+    ],
+    "tools_used": [
+      "get_forecast",
+      "get_health_advice",
+      "cams_hourly_for_routine"
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "advisor_elderly_hi": {
+    "agent": "advisor",
+    "generated_by": "fallback",
+    "persona": "elderly",
+    "language": "hi",
+    "verdict": "2025-12-14: गंभीर (AQI 408, सीमा 352–464)।",
+    "day_plan": [
+      {
+        "time": "07:00",
+        "label": "Morning walk",
+        "advice": "जितना हो सके घर के अंदर रहें। इस समय CAMS PM2.5 लगभग 241 µg/m³ (दिन के औसत से अधिक; बाहरी मॉडल)।"
+      },
+      {
+        "time": "08:00",
+        "label": "School commute",
+        "advice": "जितना हो सके घर के अंदर रहें। इस समय CAMS PM2.5 लगभग 252 µg/m³ (दिन के औसत से अधिक; बाहरी मॉडल)।"
+      },
+      {
+        "time": "17:30",
+        "label": "Evening cricket",
+        "advice": "जितना हो सके घर के अंदर रहें। इस समय CAMS PM2.5 लगभग 216 µg/m³ (दिन के औसत से कम; बाहरी मॉडल)। अपेक्षाकृत कम; हवा फिर भी प्रदूषित।"
+      }
+    ],
+    "health_notes": [
+      "स्वस्थ लोगों पर भी श्वसन प्रभाव, और फेफड़े या हृदय रोगियों पर गंभीर प्रभाव हो सकता है। हल्की शारीरिक गतिविधि में भी असर महसूस हो सकता है।",
+      "जितना हो सके घर के अंदर रहें।",
+      "यदि उपलब्ध हो तो एयर प्यूरीफ़ायर चलाएँ।",
+      "डॉक्टर द्वारा पहले से बताए गए इनहेलर या दवाएँ जारी रखें।"
+    ],
+    "see_doctor_if": "अगर सांस फूलना, सीने में दर्द या चक्कर आए तो डॉक्टर से मिलें या 112 पर कॉल करें।",
+    "hourly_source": "CAMS hourly PM2.5 via Open-Meteo (external model, not SaansPlan)",
+    "sources": [
+      {
+        "name": "SaansPlan forecast",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CPCB AQI health statements",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "CAMS via Open-Meteo",
+        "url": "https://open-meteo.com/en/docs/air-quality-api"
+      }
+    ],
+    "tools_used": [
+      "get_forecast",
+      "get_health_advice",
+      "cams_hourly_for_routine"
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "chat_en": {
+    "agent": "chat",
+    "generated_by": "fallback",
+    "answer": "For 2025-12-14, AQI is forecast at 408 (Severe), range 352–464; PM2.5 about 257 µg/m³ (mode: historical_replay). GRAP Stage III risk, Stage IV watch. This is predicted risk, not an official GRAP order; official orders are on caqm.nic.in. The forecast is pushed up mainly by: shallow night-time layer and wxp_rain_sum.",
+    "language": "en",
+    "tools_used": [
+      "get_forecast",
+      "get_grap_risk",
+      "get_drivers"
+    ],
+    "sources": [
+      {
+        "name": "SaansPlan model historical_replay",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      },
+      {
+        "name": "CPCB National AQI",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "Weather",
+        "detail": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)"
+      }
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  },
+  "chat_hi": {
+    "agent": "chat",
+    "generated_by": "fallback",
+    "answer": "2025-12-14 के लिए AQI का अनुमान 408 (गंभीर) है, सीमा 352–464; PM2.5 लगभग 257 µg/m³। हवा औसतन 1.6 km/h; वायु-सफ़ाई क्षमता: Poor।",
+    "language": "hi",
+    "tools_used": [
+      "get_forecast",
+      "get_weather"
+    ],
+    "sources": [
+      {
+        "name": "SaansPlan model historical_replay",
+        "detail": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)"
+      },
+      {
+        "name": "CAQM GRAP",
+        "url": "https://caqm.nic.in/"
+      },
+      {
+        "name": "CPCB National AQI",
+        "url": "https://cpcb.nic.in/national-air-quality-index/"
+      },
+      {
+        "name": "Weather",
+        "detail": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)"
+      }
+    ],
+    "mode": "historical_replay",
+    "issue_time": "2025-12-13T18:00:00+05:30",
+    "target_date": "2025-12-14",
+    "last_observation_time": "2025-12-13T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "model_version": "saansplan-engine-1.0.0",
+    "weather_source": "Open-Meteo Previous Runs API (day-1 lead) + Historical Forecast API (BLH)",
+    "weather_eval_type": "archived_forecast",
+    "fallback_reason": "GEMINI_API_KEY not set"
+  }
+}

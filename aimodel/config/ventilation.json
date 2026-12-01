@@ -1,0 +1,3 @@
+{"poor_below": 2000, "fair_upper": 6000, "unit": "m2/s",
+ "label": "Air-Clearing Power (ventilation coefficient)",
+ "note": "approximate, configurable indicator: boundary layer height (m) x wind speed (m/s)"}

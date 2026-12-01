@@ -1,0 +1,41 @@
+  [v1_baseline] 2019-20: n=152 MAE=34.3 (change|l2)
+  [v1_baseline] 2020-21: n=151 MAE=34.1 (change|l1)
+  [v1_baseline] 2021-22: n=151 MAE=32.1 (change|l1)
+  [v1_baseline] 2022-23: n=151 MAE=30.5 (change|l1)
+  [v2_features] 2019-20: n=152 MAE=32.2 (change|l2)
+  [v2_features] 2020-21: n=151 MAE=33.4 (change|l1)
+  [v2_features] 2021-22: n=151 MAE=31.3 (change|l1)
+  [v2_features] 2022-23: n=151 MAE=30.7 (raw|l1)
+  [v2_tail] 2019-20: n=152 MAE=30.6 (change|l2)
+  [v2_tail] 2020-21: n=151 MAE=34.3 (change|l2)
+  [v2_tail] 2021-22: n=151 MAE=33.5 (change|l1)
+  [v2_tail] 2022-23: n=151 MAE=31.8 (raw|l1)
+  [v2_rf30] 2019-20: n=152 MAE=31.9 (change|l2)
+  [v2_rf30] 2020-21: n=151 MAE=33.4 (change|l1)
+  [v2_rf30] 2021-22: n=151 MAE=30.5 (change|l1)
+  [v2_rf30] 2022-23: n=151 MAE=30.9 (raw|l1)
+  [v2_rf50] 2019-20: n=152 MAE=31.8 (change|l2)
+  [v2_rf50] 2020-21: n=151 MAE=33.6 (change|l1)
+  [v2_rf50] 2021-22: n=151 MAE=30.1 (change|l1)
+  [v2_rf50] 2022-23: n=151 MAE=31.1 (raw|l1)
+  [v2_leaves31] 2019-20: n=152 MAE=32.7 (change|l2)
+  [v2_leaves31] 2020-21: n=151 MAE=33.1 (change|l1)
+  [v2_leaves31] 2021-22: n=151 MAE=31.0 (change|l1)
+  [v2_leaves31] 2022-23: n=151 MAE=29.8 (change|l1)
+  [v2_quantile] 2019-20: n=152 MAE=32.2 (change|l2)
+  [v2_quantile] 2020-21: n=151 MAE=33.4 (change|l1)
+  [v2_quantile] 2021-22: n=151 MAE=31.3 (change|l1)
+  [v2_quantile] 2022-23: n=151 MAE=30.7 (raw|l1)
+
+=== selection winters, pooled ===
+v1_baseline    MAE= 32.77 RMSE= 43.69 bias= -2.11 cov=0.81 >300 233/285 FA30 >400 27/65 FA11
+v2_features    MAE= 31.90 RMSE= 42.28 bias= -1.18 cov=0.795 >300 230/285 FA31 >400 29/65 FA10
+v2_tail        MAE= 32.58 RMSE= 43.38 bias=  1.26 cov=0.82 >300 242/285 FA32 >400 31/65 FA12
+v2_rf30        MAE= 31.66 RMSE= 41.83 bias= -1.68 cov=0.805 >300 233/285 FA30 >400 28/65 FA9
+v2_rf50        MAE= 31.65 RMSE= 41.72 bias= -2.01 cov=0.8 >300 235/285 FA28 >400 28/65 FA8
+v2_leaves31    MAE= 31.66 RMSE= 42.32 bias= -1.56 cov=0.812 >300 233/285 FA28 >400 28/65 FA10
+v2_quantile    MAE= 31.90 RMSE= 42.28 bias= -1.18 cov=0.795 >300 230/285 FA31 >400 29/65 FA10
+persistence MAE: 42.01
+AQI>=301: brier resid=0.1023 cls=0.1017 | resid p*=0.28 hits 243/285 FA 35 | cls p*=0.73 hits 243/285 FA 35
+AQI>=401: brier resid=0.0631 cls=0.0714 | resid p*=0.08 hits 50/65 FA 65 | cls p*=0.22 hits 51/65 FA 63
+AQI>=451: brier resid=0.0152 cls=0.0128 | resid p*=0.02 hits 8/11 FA 48 | cls p*=0.02 hits 3/11 FA 48

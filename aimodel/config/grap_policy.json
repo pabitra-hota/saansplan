@@ -1,0 +1,33 @@
+{
+  "name": "Graded Response Action Plan (GRAP) for Delhi-NCR",
+  "authority": "Commission for Air Quality Management in NCR and Adjoining Areas (CAQM)",
+  "source_url": "https://caqm.nic.in/",
+  "policy_revision": "GRAP schedule as revised by CAQM (2024 revision, as understood by the engine authors)",
+  "last_verified": null,
+  "verified_by_human": false,
+  "todo": "TODO(human): verify stage bands and measures against the latest CAQM GRAP order on caqm.nic.in, then set verified_by_human=true and last_verified.",
+  "disclaimer": "SaansPlan shows PREDICTED threshold risk only. GRAP stages are invoked by the CAQM sub-committee through official orders. Predicted risk is never official activation.",
+  "stages": [
+    {"stage": 0, "name": "Below Stage I", "aqi_min": 0, "aqi_max": 200,
+     "summary": "No GRAP stage applies at these AQI levels; routine pollution-control measures continue.",
+     "summary_hi": "इन AQI स्तरों पर कोई GRAP चरण लागू नहीं होता; सामान्य प्रदूषण-नियंत्रण उपाय जारी रहते हैं।"},
+    {"stage": 1, "name": "Stage I - Poor", "aqi_min": 201, "aqi_max": 300,
+     "summary": "Measures may include: dust-mitigation enforcement at construction and demolition sites, a ban on open burning of waste, strict PUC (pollution-under-control) checks on vehicles, mechanised road sweeping and water sprinkling, and curbs on coal and firewood use in eateries.",
+     "summary_hi": "उपायों में शामिल हो सकते हैं: निर्माण स्थलों पर धूल-नियंत्रण, कचरा खुले में जलाने पर रोक, वाहनों की PUC जाँच, सड़कों की मशीन से सफाई व पानी का छिड़काव, और भोजनालयों में कोयला/लकड़ी के उपयोग पर रोक।"},
+    {"stage": 2, "name": "Stage II - Very Poor", "aqi_min": 301, "aqi_max": 400,
+     "summary": "Stage I measures continue and may be intensified: regulated operation of diesel generator sets, higher parking fees to discourage private vehicles, more public transport services, daily water sprinkling and dust suppression at hotspots.",
+     "summary_hi": "चरण I के उपाय जारी रहते हैं और कड़े किए जा सकते हैं: डीज़ल जनरेटर का नियंत्रित उपयोग, निजी वाहनों को हतोत्साहित करने के लिए पार्किंग शुल्क में वृद्धि, सार्वजनिक परिवहन में बढ़ोतरी, और हॉटस्पॉट पर धूल-नियंत्रण।"},
+    {"stage": 3, "name": "Stage III - Severe", "aqi_min": 401, "aqi_max": 450,
+     "summary": "Earlier measures continue; authorities may consider restricting non-essential construction and demolition, restricting older (BS-III petrol / BS-IV diesel) light vehicles, closing stone crushers and mining, and shifting primary classes to hybrid mode.",
+     "summary_hi": "पिछले उपाय जारी रहते हैं; अधिकारी गैर-आवश्यक निर्माण कार्यों पर रोक, पुराने (BS-III पेट्रोल / BS-IV डीज़ल) हल्के वाहनों पर प्रतिबंध, स्टोन क्रशर व खनन बंद करने, और प्राथमिक कक्षाओं को हाइब्रिड मोड में करने पर विचार कर सकते हैं।"},
+    {"stage": 4, "name": "Stage IV - Severe+", "aqi_min": 451, "aqi_max": 500,
+     "summary": "All earlier measures continue; authorities may consider stopping entry of non-essential trucks into Delhi, halting linear public projects, work-from-home for a share of staff, and hybrid or online classes for more grades.",
+     "summary_hi": "सभी पिछले उपाय जारी रहते हैं; अधिकारी दिल्ली में गैर-आवश्यक ट्रकों के प्रवेश पर रोक, सार्वजनिक परियोजनाओं के निर्माण पर रोक, कर्मचारियों के लिए घर से काम, और अधिक कक्षाओं के लिए हाइब्रिड/ऑनलाइन पढ़ाई पर विचार कर सकते हैं।"}
+  ],
+  "official_status": {
+    "current_stage": null,
+    "order_url": null,
+    "order_date": null,
+    "note": "Fill in manually from an official CAQM order. When null, the engine reports official status as not_verified."
+  }
+}

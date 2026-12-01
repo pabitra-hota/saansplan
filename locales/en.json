@@ -1,0 +1,148 @@
+{
+  "app_name": "SaansPlan",
+  "tagline": "Know your air. Plan your day.",
+  "philosophy": "Predict. Verify. Explain. Protect.",
+  "nav": {
+    "overview": "Overview",
+    "map": "Intelligence Map",
+    "weather": "Weather & Air",
+    "forecast": "Forecast & Why",
+    "routine": "My Routine",
+    "alerts": "Alerts",
+    "trust": "Trust & Performance",
+    "news": "News"
+  },
+  "mode": {
+    "live": "Live",
+    "cached": "Cached",
+    "demo": "Demo"
+  },
+  "common": {
+    "ask_saansplan": "Ask SaansPlan",
+    "why": "Why?",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "not_available": "Not available",
+    "sources": "Data: CPCB/DPCC monitors via OpenAQ · Weather: Open-Meteo · Global forecast: CAMS",
+    "confidence": "Confidence",
+    "open_map": "Open Intelligence Map",
+    "open_forecast": "Open forecast",
+    "change_area": "Change area",
+    "use_my_location": "Use my location to find the nearest monitoring station",
+    "search_locality": "Search Delhi NCR locality…",
+    "loading": "Loading forecast…",
+    "was_this_right": "Was this right?",
+    "yes": "Yes",
+    "no": "No",
+    "feedback_note": "user feedback, not verified"
+  },
+  "overview": {
+    "your_day": "Your day",
+    "today_vs_tomorrow": "Today vs Tomorrow",
+    "weather_snapshot": "Weather snapshot",
+    "air_clearing_tonight": "Air-Clearing Power tonight",
+    "latest_news": "Latest news",
+    "range_label": "Likely range (p10–p90)"
+  },
+  "weather": {
+    "title": "Weather & Air",
+    "timeline_title": "48-hour synchronized timeline",
+    "acp_title": "Air-Clearing Power",
+    "acp_note": "Approximate, configurable indicator, not an official health category.",
+    "acp_calc_note": "Ventilation maths, not a pollution forecast.",
+    "acp_unavailable": "Air-Clearing Power unavailable — required weather information is missing.",
+    "influence_title": "How weather may influence the air",
+    "two_panel_caption": "Weather and pollution patterns may be associated. This chart does not prove causation."
+  },
+  "forecast": {
+    "title": "Forecast & Why",
+    "explainer_title": "AI Explainer",
+    "drivers_title": "Key weather & emission drivers",
+    "how_it_works": "How the forecast works",
+    "how_it_works_body": "A machine-learning model (LightGBM) learned from 2+ years of Delhi monitor data, weather and the global CAMS forecast. It predicts a range: low, likely and high."
+  },
+  "routine": {
+    "title": "My Routine",
+    "persona_label": "Who is this plan for?",
+    "plan_my_day": "Plan my day",
+    "see_doctor_if": "See a doctor if…",
+    "emergency": "Emergency: 112",
+    "disclaimer": "General public-health guidance from CPCB AQI advisories. Not medical advice. SaansPlan never recommends medicines."
+  },
+  "alerts": {
+    "title": "Alerts",
+    "enable_warnings": "Enable warnings",
+    "tab_open_note": "Browser notifications require this tab to remain open (no push server).",
+    "no_crossing": "The forecast does not reach this threshold in the available period."
+  },
+  "trust": {
+    "title": "Trust & Performance",
+    "scorecard": "Model Scorecard",
+    "severe_catcher": "Severe-day catcher",
+    "actual_vs_pred": "Actual vs Predicted & Residual Error",
+    "weather_help": "Does weather help?",
+    "feature_importance": "Top 10 Model Features",
+    "demo_lab": "Demo lab"
+  },
+  "news": {
+    "title": "News",
+    "ai_summary": "AI summary",
+    "open_source": "Open source",
+    "refresh": "Refresh"
+  },
+  "dashboard": {
+    "title": "Air quality overview",
+    "description": "A look at your local air, weather and plans for tomorrow.",
+    "forecast": "Tomorrow’s air quality",
+    "likely": "Likely range",
+    "confidence": "Forecast confidence",
+    "expected": " air expected.",
+    "possible": " conditions are possible at the upper end of the forecast.",
+    "unknown": "The forecast is unavailable for this station.",
+    "details": "Explore forecast",
+    "weather": "Local weather",
+    "temp": "Temperature",
+    "wind": "Wind speed",
+    "humidity": "Humidity",
+    "rain": "Rainfall",
+    "edit": "Edit routine",
+    "empty": "Add an activity to see it here.",
+    "newsOffline": "Headlines are currently unavailable.",
+    "personal": "My planning",
+    "explore": "Explore",
+    "region": "Delhi NCR",
+    "demo": "Synthetic demo data",
+    "fresh": "Station up to date",
+    "late": "Backup station",
+    "snapshot": "Weather at",
+    "routineTitle": "Your day ahead",
+    "school": "School run",
+    "office": "Office commute",
+    "walk": "Evening walk",
+    "comparison": "Daily PM2.5 comparison",
+    "station": "Monitoring station"
+  },
+  "categories": {
+    "Good": "Good",
+    "Satisfactory": "Satisfactory",
+    "Moderate": "Moderate",
+    "Poor": "Poor",
+    "Very Poor": "Very poor",
+    "Severe": "Severe",
+    "Unavailable": "Unavailable",
+    "Fair": "Fair",
+    "High": "High",
+    "Medium": "Medium",
+    "Low": "Low"
+  },
+  "live": {
+    "airNow": "Current PM2.5",
+    "estimate": "CAMS regional estimate",
+    "mean": "24h mean",
+    "awaiting": "Awaiting model forecast",
+    "loadingNews": "Fetching headlines…",
+    "loading": "Checking feeds",
+    "available": "Public feeds",
+    "unavailable": "Feeds unavailable"
+  }
+}

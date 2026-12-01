@@ -1,0 +1,13 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+.gravitas/
+.vercel/
+__pycache__/
+*.pyc
+.pytest_cache/
+aimodel/.venv/

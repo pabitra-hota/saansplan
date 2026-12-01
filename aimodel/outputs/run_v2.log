@@ -1,0 +1,45 @@
+aqi h=1: chosen=change|l2 | static test MAE main=21.8 v1=23.6 persistence=27.9 rf=23.4
+aqi h=2: chosen=change|l2 | static test MAE main=27.7 v1=30.2 persistence=38.0 rf=31.3
+aqi h=3: chosen=change|l2 | static test MAE main=28.4 v1=31.6 persistence=41.9 rf=32.8
+pm25 h=1: chosen=change|l2 | static test MAE main=16.6 v1=17.3 persistence=23.7 rf=18.2
+pm25 h=2: chosen=change|l2 | static test MAE main=18.8 v1=19.0 persistence=26.5 rf=20.1
+pm25 h=3: chosen=raw|l1 | static test MAE main=18.8 v1=19.7 persistence=27.2 rf=20.8
+test period: {'from': '2025-03-12', 'to': '2026-11-29'} n= 628
+--- aqi (h=1) ---
+  lightgbm                                         n=628 MAE=21.782 RMSE=30.124 R2=0.898 bias=-4.835 skill=0.218
+  random_forest                                    n=628 MAE=23.42 RMSE=32.001 R2=0.885 bias=-4.578 skill=0.159
+  persistence                                      n=628 MAE=27.858 RMSE=38.766 R2=0.832 bias=-0.078 skill=0.0
+  rolling_mean_7d                                  n=628 MAE=34.818 RMSE=46.497 R2=0.758 bias=-0.38 skill=-0.25
+  cams_raw                                         n=628 MAE=60.549 RMSE=80.05 R2=0.282 bias=-17.333 skill=-1.173
+  lightgbm_on_cams_rows                            n=628 MAE=21.782 RMSE=30.124 R2=0.898 bias=-4.835 skill=0.218
+  lightgbm_archived_forecast_weather               n=628 MAE=21.757 RMSE=30.317 R2=0.897 bias=-4.755 skill=0.219
+  lightgbm_observed_weather_same_rows_as_archived  n=628 MAE=21.782 RMSE=30.124 R2=0.898 bias=-4.835 skill=0.218
+  coverage: {'target': 0.9, 'empirical': 0.881, 'winter': 0.877, 'other': 0.882, 'mean_width': 90.1, 'sample_count': 628, 'method': 'split-conformal, absolute errors, season-Mondrian (winter=Oct-Feb)', 'q': {'all': 49.5, 'winter': 55.8, 'other': 39.6}}
+  weather benefit: {'mae_without_weather': 26.34, 'mae_with_weather': 21.78, 'mae_with_archived_forecast_weather': 21.757, 'sample_count': 628, 'evaluation_period': {'from': '2025-03-12', 'to': '2026-11-29'}}
+  by horizon: {"h2": {"lightgbm": 27.672, "persistence": 38.024}, "h3": {"lightgbm": 28.433, "persistence": 41.871}}
+--- pm25 (h=1) ---
+  lightgbm                                         n=652 MAE=16.608 RMSE=26.728 R2=0.831 bias=-3.032 skill=0.299
+  random_forest                                    n=652 MAE=18.207 RMSE=28.219 R2=0.812 bias=3.098 skill=0.232
+  persistence                                      n=652 MAE=23.7 RMSE=37.873 R2=0.661 bias=-0.261 skill=0.0
+  rolling_mean_7d                                  n=652 MAE=23.052 RMSE=36.831 R2=0.679 bias=-0.229 skill=0.027
+  cams_raw                                         n=652 MAE=37.416 RMSE=52.463 R2=0.35 bias=-2.55 skill=-0.579
+  lightgbm_on_cams_rows                            n=652 MAE=16.608 RMSE=26.728 R2=0.831 bias=-3.032 skill=0.299
+  lightgbm_archived_forecast_weather               n=652 MAE=16.814 RMSE=26.734 R2=0.831 bias=-2.097 skill=0.291
+  lightgbm_observed_weather_same_rows_as_archived  n=652 MAE=16.608 RMSE=26.728 R2=0.831 bias=-3.032 skill=0.299
+  coverage: {'target': 0.9, 'empirical': 0.885, 'winter': 0.867, 'other': 0.894, 'mean_width': 69.6, 'sample_count': 652, 'method': 'split-conformal, absolute errors, season-Mondrian (winter=Oct-Feb)', 'q': {'all': 41.7, 'winter': 60.2, 'other': 21.7}}
+  weather benefit: {'mae_without_weather': 19.04, 'mae_with_weather': 16.61, 'mae_with_archived_forecast_weather': 16.814, 'sample_count': 652, 'evaluation_period': {'from': '2025-03-12', 'to': '2026-11-29'}}
+  by horizon: {"h2": {"lightgbm": 18.774, "persistence": 26.487}, "h3": {"lightgbm": 18.753, "persistence": 27.208}}
+AQI > 200: events=230 LGBM P/R/F1=0.9/0.865/0.882 FAR=0.1 | persistence P/R/F1=0.848/0.848/0.848 | alerts={'hits': 227, 'misses': 3, 'false_alarms': 92}
+AQI > 300: events=93 LGBM P/R/F1=0.895/0.731/0.805 FAR=0.105 | persistence P/R/F1=0.804/0.796/0.8 | alerts={'hits': 90, 'misses': 3, 'false_alarms': 38}
+AQI > 400: events=10 LGBM P/R/F1=1.0/0.2/0.333 FAR=0.0 | persistence P/R/F1=0.5/0.5/0.5 | alerts={'hits': 9, 'misses': 1, 'false_alarms': 31}
+AQI > 450: events=1 LGBM P/R/F1=None/0.0/None FAR=None | persistence P/R/F1=0.0/0.0/0.0 | alerts={'hits': 1, 'misses': 0, 'false_alarms': 1}
+exports: forecast.json (mode=live_model, target 2026-12-02), forecast_replay_default.json (issue 2025-12-13), replay_index.json (628 dates), demo_agents.json
+[skip] inspect (outputs exist; use --force)
+[skip] build (outputs exist; use --force)
+[skip] weather (outputs exist; use --force)
+[run ] train: scripts/train.py
+[ ok ] train in 160.2s
+[run ] evaluate: scripts/evaluate.py
+[ ok ] evaluate in 1.2s
+[run ] export: scripts/export.py
+[ ok ] export in 1.5s

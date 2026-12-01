@@ -1,0 +1,17 @@
+{
+  "locations": [
+    {"id": "delhi", "name": "Delhi (city)", "type": "city", "lat": 28.6139, "lon": 77.2090,
+     "source": "City centre reference point (Connaught Place area)", "has_model": true},
+    {"id": "dtu", "name": "DTU, Delhi - CPCB", "type": "station", "cpcb_site": "site_118", "lat": 28.7500, "lon": 77.1113,
+     "source": "Approximate public CPCB CAAQMS station coordinates (station listing / OpenAQ); not present in the data files. TODO: verify", "has_model": false},
+    {"id": "ihbas", "name": "IHBAS, Dilshad Garden, Delhi - CPCB", "type": "station", "cpcb_site": "site_114", "lat": 28.6812, "lon": 77.3025,
+     "source": "Approximate public CPCB CAAQMS station coordinates (station listing / OpenAQ); not present in the data files. TODO: verify", "has_model": false},
+    {"id": "ito", "name": "ITO, Delhi - CPCB", "type": "station", "cpcb_site": "site_117", "lat": 28.6286, "lon": 77.2410,
+     "source": "Approximate public CPCB CAAQMS station coordinates (station listing / OpenAQ); not present in the data files. TODO: verify", "has_model": false},
+    {"id": "sirifort", "name": "Sirifort, Delhi - CPCB", "type": "station", "cpcb_site": "site_119", "lat": 28.5504, "lon": 77.2159,
+     "source": "Approximate public CPCB CAAQMS station coordinates (station listing / OpenAQ); not present in the data files. TODO: verify", "has_model": false}
+  ],
+  "excluded": [
+    {"file": "ipo2017-2023.csv", "reason": "byte-identical to ihbas2017-2023.csv (same MD5); not ITO", "label": "duplicate_of_ihbas"}
+  ]
+}

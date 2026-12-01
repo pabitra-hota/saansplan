@@ -1,0 +1,41 @@
+  [v2_rf50_widecal] 2023-24: n=152 MAE=29.5 (raw|l1)
+  [v2_rf50_widecal] 2024-25: n=149 MAE=31.9 (change|l1)
+  [v2_rf50_widecal] 2025-26: n=151 MAE=28.2 (change|l2)
+  [v1_baseline] 2023-24: n=152 MAE=37.0 (raw|l1)
+  [v1_baseline] 2024-25: n=149 MAE=35.3 (change|l2)
+  [v1_baseline] 2025-26: n=151 MAE=31.9 (change|l2)
+  [v2_rf50_widecal] 2023-24: n=152 MAE=32.6 (raw|l1)
+  [v2_rf50_widecal] 2024-25: n=151 MAE=33.6 (change|l1)
+  [v2_rf50_widecal] 2025-26: n=151 MAE=31.6 (change|l2)
+  [v2_rf50_widecal] 2019-20: n=152 MAE=36.8 (raw|l1)
+  [v2_rf50_widecal] 2020-21: n=151 MAE=38.9 (raw|l1)
+  [v2_rf50_widecal] 2021-22: n=151 MAE=32.9 (raw|l1)
+  [v2_rf50_widecal] 2022-23: n=151 MAE=29.4 (raw|l1)
+{
+ "thresholds": {
+  "301": 0.44,
+  "401": 0.18,
+  "451": 0.03
+ },
+ "pm25_bias_pct": {
+  "2019-20": -1.8,
+  "2020-21": -1.3,
+  "2021-22": 3.9,
+  "2022-23": 6.2,
+  "2023-24": 5.3,
+  "2024-25": -8.2,
+  "2025-26": -10.3
+ }
+}
+2023-24 observed_weather  saansplan_v2: MAE=29.53 persist=32.51 bias%=3.0 cov=0.842 | >=301 point 88/92 FA6 prob 88/92 FA6 | >=401 point 6/15 FA3 prob 12/15 FA20 | >=451 point 0/2 FA0 prob 1/2 FA20
+2023-24 observed_weather  saansplan_v1: MAE=36.99 persist=32.51 bias%=6.9 cov=0.901 | >=301 point 89/92 FA12 | >=401 point 9/15 FA9 | >=451 point 0/2 FA0
+2023-24 archived_forecast saansplan_v2: MAE=46.72 persist=37.73 bias%=10.9 cov=0.659 | >=301 point 14/16 FA2 prob 15/16 FA3 | >=401 point 0/2 FA0 prob 0/2 FA0 | >=451 point 0/0 FA0 prob 0/0 FA0
+2023-24 archived_forecast saansplan_v1: MAE=65.33 persist=37.73 bias%=22.7 cov=0.659 | >=301 point 16/16 FA8 | >=401 point 0/2 FA2 | >=451 point 0/0 FA0
+2024-25 observed_weather  saansplan_v2: MAE=31.9 persist=37.82 bias%=-3.1 cov=0.819 | >=301 point 58/67 FA3 prob 59/67 FA5 | >=401 point 4/14 FA1 prob 5/14 FA5 | >=451 point 0/3 FA0 prob 2/3 FA4
+2024-25 observed_weather  saansplan_v1: MAE=35.27 persist=37.82 bias%=-4.2 cov=0.933 | >=301 point 50/67 FA6 | >=401 point 4/14 FA1 | >=451 point 0/3 FA0
+2024-25 archived_forecast saansplan_v2: MAE=32.35 persist=37.82 bias%=-3.9 cov=0.846 | >=301 point 56/67 FA3 prob 56/67 FA3 | >=401 point 4/14 FA0 prob 5/14 FA3 | >=451 point 0/3 FA0 prob 2/3 FA5
+2024-25 archived_forecast saansplan_v1: MAE=35.71 persist=37.82 bias%=-5.0 cov=0.926 | >=301 point 52/67 FA3 | >=401 point 1/14 FA0 | >=451 point 0/3 FA0
+2025-26 observed_weather  saansplan_v2: MAE=28.21 persist=35.05 bias%=-4.8 cov=0.881 | >=301 point 57/80 FA5 prob 57/80 FA5 | >=401 point 2/10 FA0 prob 7/10 FA7 | >=451 point 0/1 FA0 prob 1/1 FA8
+2025-26 observed_weather  saansplan_v1: MAE=31.89 persist=35.05 bias%=-6.2 cov=0.854 | >=301 point 53/80 FA3 | >=401 point 2/10 FA0 | >=451 point 0/1 FA0
+2025-26 archived_forecast saansplan_v2: MAE=27.82 persist=35.05 bias%=-4.6 cov=0.881 | >=301 point 57/80 FA5 prob 59/80 FA5 | >=401 point 2/10 FA0 prob 7/10 FA8 | >=451 point 0/1 FA0 prob 1/1 FA8
+2025-26 archived_forecast saansplan_v1: MAE=30.83 persist=35.05 bias%=-6.1 cov=0.861 | >=301 point 54/80 FA4 | >=401 point 2/10 FA0 | >=451 point 0/1 FA0

@@ -1,0 +1,14 @@
+{
+  "dtu": {
+    "mean_ratio_to_city_aqi": 1.043,
+    "mean_ratio_to_city_pm25": 2.091
+  },
+  "ihbas": {
+    "mean_ratio_to_city_aqi": 0.902,
+    "mean_ratio_to_city_pm25": 1.808
+  },
+  "sirifort": {
+    "mean_ratio_to_city_aqi": 1.028,
+    "mean_ratio_to_city_pm25": 2.061
+  }
+}

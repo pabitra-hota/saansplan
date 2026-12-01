@@ -1,0 +1,504 @@
+{
+  "generated_at": "2026-12-01T02:03:46",
+  "mode": "live_model",
+  "issue_date": "2026-12-01",
+  "target_date": "2026-12-02",
+  "model_version": "saansplan-engine-1.0.0",
+  "provenance": {
+    "issue_time": "2026-12-01T18:00:00+05:30",
+    "last_observation_time": "2026-11-29T16:00:00+05:30",
+    "data_source": "CPCB city AQI bulletin + CPCB/CAAQMS PM2.5 daily (EnviroCatalysts India Air Quality Portal export)",
+    "weather_source": "Open-Meteo Forecast API (live forecast)",
+    "weather_eval_type": "live_forecast"
+  },
+  "locations": [
+    {
+      "id": "delhi",
+      "name": "Delhi (city)",
+      "type": "city",
+      "coordinates": [
+        77.209,
+        28.6139
+      ],
+      "today": 145.0,
+      "tomorrow": 232.8,
+      "forecast": {
+        "aqi": {
+          "point": 353.3,
+          "lower": 274.2,
+          "upper": 432.5,
+          "category": "Very Poor",
+          "confidence": "Medium",
+          "color": "#FF0000"
+        },
+        "pm25": {
+          "point": 232.8,
+          "lower": 157.5,
+          "upper": 308.1,
+          "category": "Very Poor",
+          "confidence": "Low"
+        },
+        "grap_risk": {
+          "type": "predicted_risk_not_official",
+          "is_official": false,
+          "predicted_stage": 2,
+          "predicted_stage_name": "Stage II - Very Poor",
+          "stages_in_interval": [
+            1,
+            2,
+            3
+          ],
+          "watch_stages": [
+            3,
+            4
+          ],
+          "headline": "GRAP Stage II risk, Stage IV watch.",
+          "lead_time": {
+            "horizon_days": 3,
+            "issue_date": "2026-12-01",
+            "target_date": "2026-12-02",
+            "text": "tomorrow (2026-12-02), issued 2026-12-01 18:00 IST, ~1 day lead (daily resolution; 3 days after the latest observation)"
+          },
+          "wording": "Predicted threshold risk only. If such levels occur, they may lead authorities to consider GRAP measures; official decisions are published by CAQM.",
+          "source_url": "https://caqm.nic.in/",
+          "policy_verified_by_human": false
+        },
+        "alert_status": {
+          "metric": "aqi",
+          "threshold": 451,
+          "unit": "AQI",
+          "status": "WATCH",
+          "probability": 0.04,
+          "rule": "exceedance_probability",
+          "reason": "Estimated probability 4% is above the watch cut-off 3% (tuned to catch severe days).",
+          "label": "AQI >= 451 (GRAP Stage IV band)",
+          "is_official": false
+        }
+      },
+      "weather": {
+        "available": true,
+        "date": "2026-12-02",
+        "wind_kmh": {
+          "mean": 2.3,
+          "min": 0.2,
+          "max": 4.6
+        },
+        "boundary_layer_height_m": {
+          "mean": 168.0,
+          "min": 10.0,
+          "max": 785.0
+        },
+        "temperature_c": {
+          "mean": 17.7,
+          "min": 13.3,
+          "max": 22.3
+        },
+        "humidity_pct": {
+          "mean": 76.0
+        },
+        "rain_mm": 0.0,
+        "pressure_hpa": 996.0,
+        "cloud_cover_pct": 85.0,
+        "night_before": {
+          "wind_kmh": 3.5,
+          "blh_m": 31.0
+        },
+        "air_clearing_power": {
+          "value": 108,
+          "unit": "m2/s",
+          "band": "Poor",
+          "label": "Air-Clearing Power (ventilation coefficient)",
+          "note": "approximate, configurable indicator: boundary layer height (m) x wind speed (m/s)",
+          "daily_mean_of_hourly": 151.0
+        }
+      },
+      "weather_hourly": [
+        {
+          "time": "2026-12-01T18:00:00",
+          "temperature_c": 19.2,
+          "wind_kmh": 3.0,
+          "blh_m": 30.0,
+          "humidity_pct": 73,
+          "precip_mm": 0.0,
+          "air_clearing_power": 25
+        },
+        {
+          "time": "2026-12-01T19:00:00",
+          "temperature_c": 18.2,
+          "wind_kmh": 4.4,
+          "blh_m": 40.0,
+          "humidity_pct": 77,
+          "precip_mm": 0.0,
+          "air_clearing_power": 49
+        },
+        {
+          "time": "2026-12-01T20:00:00",
+          "temperature_c": 17.6,
+          "wind_kmh": 4.1,
+          "blh_m": 35.0,
+          "humidity_pct": 78,
+          "precip_mm": 0.0,
+          "air_clearing_power": 40
+        },
+        {
+          "time": "2026-12-01T21:00:00",
+          "temperature_c": 17.1,
+          "wind_kmh": 2.7,
+          "blh_m": 25.0,
+          "humidity_pct": 78,
+          "precip_mm": 0.0,
+          "air_clearing_power": 19
+        },
+        {
+          "time": "2026-12-01T22:00:00",
+          "temperature_c": 16.4,
+          "wind_kmh": 2.8,
+          "blh_m": 25.0,
+          "humidity_pct": 79,
+          "precip_mm": 0.0,
+          "air_clearing_power": 19
+        },
+        {
+          "time": "2026-12-01T23:00:00",
+          "temperature_c": 15.7,
+          "wind_kmh": 4.2,
+          "blh_m": 30.0,
+          "humidity_pct": 81,
+          "precip_mm": 0.0,
+          "air_clearing_power": 35
+        },
+        {
+          "time": "2026-12-02T00:00:00",
+          "temperature_c": 15.3,
+          "wind_kmh": 4.5,
+          "blh_m": 35.0,
+          "humidity_pct": 83,
+          "precip_mm": 0.0,
+          "air_clearing_power": 44
+        },
+        {
+          "time": "2026-12-02T01:00:00",
+          "temperature_c": 15.3,
+          "wind_kmh": 4.1,
+          "blh_m": 35.0,
+          "humidity_pct": 84,
+          "precip_mm": 0.0,
+          "air_clearing_power": 40
+        },
+        {
+          "time": "2026-12-02T02:00:00",
+          "temperature_c": 15.2,
+          "wind_kmh": 3.9,
+          "blh_m": 35.0,
+          "humidity_pct": 84,
+          "precip_mm": 0.0,
+          "air_clearing_power": 38
+        },
+        {
+          "time": "2026-12-02T03:00:00",
+          "temperature_c": 15.0,
+          "wind_kmh": 2.9,
+          "blh_m": 35.0,
+          "humidity_pct": 85,
+          "precip_mm": 0.0,
+          "air_clearing_power": 28
+        },
+        {
+          "time": "2026-12-02T04:00:00",
+          "temperature_c": 14.3,
+          "wind_kmh": 2.9,
+          "blh_m": 25.0,
+          "humidity_pct": 87,
+          "precip_mm": 0.0,
+          "air_clearing_power": 20
+        },
+        {
+          "time": "2026-12-02T05:00:00",
+          "temperature_c": 13.8,
+          "wind_kmh": 2.8,
+          "blh_m": 25.0,
+          "humidity_pct": 89,
+          "precip_mm": 0.0,
+          "air_clearing_power": 19
+        },
+        {
+          "time": "2026-12-02T06:00:00",
+          "temperature_c": 13.3,
+          "wind_kmh": 3.4,
+          "blh_m": 30.0,
+          "humidity_pct": 90,
+          "precip_mm": 0.0,
+          "air_clearing_power": 28
+        },
+        {
+          "time": "2026-12-02T07:00:00",
+          "temperature_c": 13.3,
+          "wind_kmh": 3.1,
+          "blh_m": 30.0,
+          "humidity_pct": 92,
+          "precip_mm": 0.0,
+          "air_clearing_power": 26
+        },
+        {
+          "time": "2026-12-02T08:00:00",
+          "temperature_c": 15.1,
+          "wind_kmh": 3.0,
+          "blh_m": 40.0,
+          "humidity_pct": 87,
+          "precip_mm": 0.0,
+          "air_clearing_power": 33
+        },
+        {
+          "time": "2026-12-02T09:00:00",
+          "temperature_c": 17.3,
+          "wind_kmh": 1.3,
+          "blh_m": 85.0,
+          "humidity_pct": 82,
+          "precip_mm": 0.0,
+          "air_clearing_power": 31
+        },
+        {
+          "time": "2026-12-02T10:00:00",
+          "temperature_c": 19.4,
+          "wind_kmh": 0.4,
+          "blh_m": 195.0,
+          "humidity_pct": 72,
+          "precip_mm": 0.0,
+          "air_clearing_power": 22
+        },
+        {
+          "time": "2026-12-02T11:00:00",
+          "temperature_c": 21.0,
+          "wind_kmh": 1.5,
+          "blh_m": 355.0,
+          "humidity_pct": 66,
+          "precip_mm": 0.0,
+          "air_clearing_power": 148
+        },
+        {
+          "time": "2026-12-02T12:00:00",
+          "temperature_c": 22.0,
+          "wind_kmh": 2.7,
+          "blh_m": 705.0,
+          "humidity_pct": 60,
+          "precip_mm": 0.0,
+          "air_clearing_power": 529
+        },
+        {
+          "time": "2026-12-02T13:00:00",
+          "temperature_c": 22.3,
+          "wind_kmh": 4.0,
+          "blh_m": 785.0,
+          "humidity_pct": 58,
+          "precip_mm": 0.0,
+          "air_clearing_power": 872
+        },
+        {
+          "time": "2026-12-02T14:00:00",
+          "temperature_c": 22.2,
+          "wind_kmh": 4.6,
+          "blh_m": 775.0,
+          "humidity_pct": 57,
+          "precip_mm": 0.0,
+          "air_clearing_power": 990
+        },
+        {
+          "time": "2026-12-02T15:00:00",
+          "temperature_c": 22.1,
+          "wind_kmh": 3.6,
+          "blh_m": 710.0,
+          "humidity_pct": 56,
+          "precip_mm": 0.0,
+          "air_clearing_power": 710
+        },
+        {
+          "time": "2026-12-02T16:00:00",
+          "temperature_c": 21.3,
+          "wind_kmh": 1.2,
+          "blh_m": 30.0,
+          "humidity_pct": 68,
+          "precip_mm": 0.0,
+          "air_clearing_power": 10
+        },
+        {
+          "time": "2026-12-02T17:00:00",
+          "temperature_c": 20.0,
+          "wind_kmh": 1.3,
+          "blh_m": 20.0,
+          "humidity_pct": 70,
+          "precip_mm": 0.0,
+          "air_clearing_power": 7
+        },
+        {
+          "time": "2026-12-02T18:00:00",
+          "temperature_c": 19.4,
+          "wind_kmh": 1.2,
+          "blh_m": 15.0,
+          "humidity_pct": 72,
+          "precip_mm": 0.0,
+          "air_clearing_power": 5
+        },
+        {
+          "time": "2026-12-02T19:00:00",
+          "temperature_c": 18.7,
+          "wind_kmh": 0.7,
+          "blh_m": 10.0,
+          "humidity_pct": 73,
+          "precip_mm": 0.0,
+          "air_clearing_power": 2
+        },
+        {
+          "time": "2026-12-02T20:00:00",
+          "temperature_c": 18.2,
+          "wind_kmh": 0.2,
+          "blh_m": 10.0,
+          "humidity_pct": 74,
+          "precip_mm": 0.0,
+          "air_clearing_power": 1
+        },
+        {
+          "time": "2026-12-02T21:00:00",
+          "temperature_c": 17.7,
+          "wind_kmh": 0.4,
+          "blh_m": 10.0,
+          "humidity_pct": 76,
+          "precip_mm": 0.0,
+          "air_clearing_power": 1
+        },
+        {
+          "time": "2026-12-02T22:00:00",
+          "temperature_c": 17.2,
+          "wind_kmh": 0.5,
+          "blh_m": 10.0,
+          "humidity_pct": 78,
+          "precip_mm": 0.0,
+          "air_clearing_power": 1
+        },
+        {
+          "time": "2026-12-02T23:00:00",
+          "temperature_c": 16.6,
+          "wind_kmh": 1.5,
+          "blh_m": 20.0,
+          "humidity_pct": 80,
+          "precip_mm": 0.0,
+          "air_clearing_power": 8
+        }
+      ],
+      "drivers": [
+        {
+          "feature": "wx_night_blh_mean",
+          "label": "Shallow night-time layer",
+          "value": 31.25,
+          "contribution": 43.1,
+          "direction": "up"
+        },
+        {
+          "feature": "aqi_lag0",
+          "label": "Lower latest observed AQI",
+          "value": 311.0,
+          "contribution": -42.7,
+          "direction": "down"
+        },
+        {
+          "feature": "wxp_vent_mean",
+          "label": "wxp_vent_mean",
+          "value": 156.69,
+          "contribution": 14.1,
+          "direction": "up"
+        },
+        {
+          "feature": "wxp_rain_sum",
+          "label": "wxp_rain_sum",
+          "value": 0.0,
+          "contribution": 11.9,
+          "direction": "up"
+        },
+        {
+          "feature": "wxp_blh_mean",
+          "label": "wxp_blh_mean",
+          "value": 178.75,
+          "contribution": 9.6,
+          "direction": "up"
+        },
+        {
+          "feature": "wx_evening_wind_mean",
+          "label": "wx_evening_wind_mean",
+          "value": 0.75,
+          "contribution": -8.6,
+          "direction": "down"
+        }
+      ],
+      "data_freshness": {
+        "last_observation_time": "2026-11-29T16:00:00+05:30",
+        "mode": "live_model",
+        "warnings": [
+          "Live forecast uses observations up to 2026-11-29 (latest available), i.e. a 3-day lead model."
+        ]
+      }
+    },
+    {
+      "id": "dtu",
+      "name": "DTU, Delhi - CPCB",
+      "type": "station",
+      "coordinates": [
+        77.1113,
+        28.75
+      ],
+      "today": null,
+      "tomorrow": null,
+      "forecast": null,
+      "data_freshness": {
+        "last_observation_date": "2025-12-31",
+        "note": "Station data covers 2024-2025 only; no station-level model (tomorrow=null)."
+      }
+    },
+    {
+      "id": "ihbas",
+      "name": "IHBAS, Dilshad Garden, Delhi - CPCB",
+      "type": "station",
+      "coordinates": [
+        77.3025,
+        28.6812
+      ],
+      "today": null,
+      "tomorrow": null,
+      "forecast": null,
+      "data_freshness": {
+        "last_observation_date": "2025-12-31",
+        "note": "Station data covers 2024-2025 only; no station-level model (tomorrow=null)."
+      }
+    },
+    {
+      "id": "ito",
+      "name": "ITO, Delhi - CPCB",
+      "type": "station",
+      "coordinates": [
+        77.241,
+        28.6286
+      ],
+      "today": null,
+      "tomorrow": null,
+      "forecast": null,
+      "data_freshness": {
+        "last_observation_date": "2025-12-31",
+        "note": "Station data covers 2024-2025 only; no station-level model (tomorrow=null)."
+      }
+    },
+    {
+      "id": "sirifort",
+      "name": "Sirifort, Delhi - CPCB",
+      "type": "station",
+      "coordinates": [
+        77.2159,
+        28.5504
+      ],
+      "today": null,
+      "tomorrow": null,
+      "forecast": null,
+      "data_freshness": {
+        "last_observation_date": "2025-12-31",
+        "note": "Station data covers 2024-2025 only; no station-level model (tomorrow=null)."
+      }
+    }
+  ]
+}

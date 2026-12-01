@@ -1,0 +1,296 @@
+{
+  "version": "saansplan-engine-1.0.0",
+  "v2_config": {
+    "config": "v2_rf50_widecal",
+    "prob_method": "residual_cdf",
+    "thresholds": {
+      "301": 0.44,
+      "401": 0.18,
+      "451": 0.03
+    }
+  },
+  "models": [
+    {
+      "target": "aqi",
+      "horizon_days": 1,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l2, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-28",
+      "split_ranges": {
+        "train": [
+          "2015-05-01",
+          "2022-04-26"
+        ],
+        "val": [
+          "2022-04-27",
+          "2024-01-15"
+        ],
+        "cal": [
+          "2024-01-16",
+          "2025-03-10"
+        ],
+        "test": [
+          "2025-03-11",
+          "2026-11-28"
+        ]
+      },
+      "n_rows": {
+        "train": 2509,
+        "val": 627,
+        "cal": 418,
+        "test": 628
+      },
+      "purpose": "live_model (production)",
+      "units": "AQI",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 21.78,
+        "v1_static_test_mae": 23.61,
+        "chosen": "change|l2",
+        "validation_mae": {
+          "raw|l1": 28.845,
+          "raw|l2": 28.594,
+          "change|l1": 27.802,
+          "change|l2": 27.38
+        }
+      },
+      "file": "aqi_h1.pkl"
+    },
+    {
+      "target": "aqi",
+      "horizon_days": 2,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l1, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-27",
+      "split_ranges": {
+        "train": [
+          "2015-05-01",
+          "2022-04-27"
+        ],
+        "val": [
+          "2022-04-28",
+          "2024-01-16"
+        ],
+        "cal": [
+          "2024-01-17",
+          "2025-03-11"
+        ],
+        "test": [
+          "2025-03-12",
+          "2026-11-27"
+        ]
+      },
+      "n_rows": {
+        "train": 2507,
+        "val": 627,
+        "cal": 418,
+        "test": 626
+      },
+      "purpose": "live_model (production)",
+      "units": "AQI",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 27.67,
+        "v1_static_test_mae": 30.2,
+        "chosen": "change|l2",
+        "validation_mae": {
+          "raw|l1": 33.793,
+          "raw|l2": 34.188,
+          "change|l1": 33.762,
+          "change|l2": 33.072
+        }
+      },
+      "file": "aqi_h2.pkl"
+    },
+    {
+      "target": "aqi",
+      "horizon_days": 3,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l1, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-26",
+      "split_ranges": {
+        "train": [
+          "2015-05-01",
+          "2022-04-27"
+        ],
+        "val": [
+          "2022-04-28",
+          "2024-01-15"
+        ],
+        "cal": [
+          "2024-01-16",
+          "2025-03-10"
+        ],
+        "test": [
+          "2025-03-11",
+          "2026-11-26"
+        ]
+      },
+      "n_rows": {
+        "train": 2505,
+        "val": 626,
+        "cal": 418,
+        "test": 626
+      },
+      "purpose": "live_model (production)",
+      "units": "AQI",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 28.43,
+        "v1_static_test_mae": 31.56,
+        "chosen": "change|l2",
+        "validation_mae": {
+          "raw|l1": 35.396,
+          "raw|l2": 35.038,
+          "change|l1": 36.375,
+          "change|l2": 34.929
+        }
+      },
+      "file": "aqi_h3.pkl"
+    },
+    {
+      "target": "pm25",
+      "horizon_days": 1,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l2, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-28",
+      "split_ranges": {
+        "train": [
+          "2015-01-02",
+          "2022-02-23"
+        ],
+        "val": [
+          "2022-02-24",
+          "2023-12-06"
+        ],
+        "cal": [
+          "2023-12-07",
+          "2025-02-12"
+        ],
+        "test": [
+          "2025-02-13",
+          "2026-11-28"
+        ]
+      },
+      "n_rows": {
+        "train": 2606,
+        "val": 651,
+        "cal": 434,
+        "test": 652
+      },
+      "purpose": "live_model (production)",
+      "units": "\u00b5g/m\u00b3",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 16.61,
+        "v1_static_test_mae": 17.29,
+        "chosen": "change|l2",
+        "validation_mae": {
+          "raw|l1": 21.919,
+          "raw|l2": 25.718,
+          "change|l1": 21.822,
+          "change|l2": 21.791
+        }
+      },
+      "file": "pm25_h1.pkl"
+    },
+    {
+      "target": "pm25",
+      "horizon_days": 2,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l1, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-27",
+      "split_ranges": {
+        "train": [
+          "2015-01-02",
+          "2022-02-22"
+        ],
+        "val": [
+          "2022-02-23",
+          "2023-12-05"
+        ],
+        "cal": [
+          "2023-12-06",
+          "2025-02-11"
+        ],
+        "test": [
+          "2025-02-12",
+          "2026-11-27"
+        ]
+      },
+      "n_rows": {
+        "train": 2605,
+        "val": 651,
+        "cal": 434,
+        "test": 652
+      },
+      "purpose": "live_model (production)",
+      "units": "\u00b5g/m\u00b3",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 18.77,
+        "v1_static_test_mae": 18.95,
+        "chosen": "change|l2",
+        "validation_mae": {
+          "raw|l1": 23.284,
+          "raw|l2": 27.735,
+          "change|l1": 24.258,
+          "change|l2": 23.205
+        }
+      },
+      "file": "pm25_h2.pkl"
+    },
+    {
+      "target": "pm25",
+      "horizon_days": 3,
+      "target_type": "change",
+      "algorithm": "LightGBM (objective=l2, target=change, features=v2, blended with Random Forest w=0.5)",
+      "training_cutoff": "2026-11-26",
+      "split_ranges": {
+        "train": [
+          "2015-01-02",
+          "2022-02-22"
+        ],
+        "val": [
+          "2022-02-23",
+          "2023-12-05"
+        ],
+        "cal": [
+          "2023-12-06",
+          "2025-02-11"
+        ],
+        "test": [
+          "2025-02-12",
+          "2026-11-26"
+        ]
+      },
+      "n_rows": {
+        "train": 2605,
+        "val": 651,
+        "cal": 434,
+        "test": 651
+      },
+      "purpose": "live_model (production)",
+      "units": "\u00b5g/m\u00b3",
+      "version": "saansplan-engine-1.0.0",
+      "weather_training_source": "ERA5 archive (observed_weather, perfect-prognosis training)",
+      "selection": {
+        "v2_static_test_mae": 18.75,
+        "v1_static_test_mae": 19.75,
+        "chosen": "raw|l1",
+        "validation_mae": {
+          "raw|l1": 23.939,
+          "raw|l2": 27.76,
+          "change|l1": 25.188,
+          "change|l2": 24.311
+        }
+      },
+      "file": "pm25_h3.pkl"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "poor_below": 2000,
+  "fair_upper": 6000,
+  "note": "Approximate, configurable indicator, not an official health category."
+}
